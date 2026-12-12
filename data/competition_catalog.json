@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-12T04:27:16.248927+00:00",
+  "generated_at_utc": "2026-12-12T20:00:11.311825+00:00",
   "country": "FRA",
   "years": [
     2026,
     2027
   ],
-  "count": 65,
+  "count": 68,
   "errors": [
     {
       "to_id": "31646",
@@ -116,6 +116,10 @@
       "message": "HTTP Error 404: Not Found"
     },
     {
+      "to_id": "31672",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
       "to_id": "31770",
       "message": "HTTP Error 404: Not Found"
     },
@@ -153,13 +157,13 @@
     }
   ],
   "coverage_status": "partial",
-  "entries_tournaments": 2,
+  "entries_tournaments": 1,
   "tournaments": [
     {
       "to_id": "31094",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:07.159967+00:00",
+      "checked_at_utc": "2026-12-12T19:58:34.502083+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m",
       "organizer": "Rennes Cie",
@@ -175,7 +179,7 @@
       "to_id": "31448",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:08.254794+00:00",
+      "checked_at_utc": "2026-12-12T19:58:36.104541+00:00",
       "year": "2026",
       "name": "Concours 2x18m Sélectif + CRJ - Compagnie Héraclès",
       "organizer": "Compagnie Héraclès de Villeurbanne",
@@ -191,7 +195,7 @@
       "to_id": "31646",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:09.408320+00:00",
+      "checked_at_utc": "2026-12-12T19:58:37.773282+00:00",
       "year": "2026",
       "name": "Challenge des Ecoles d'Arc Bretagne",
       "organizer": "Les ARCHERS de KEROUAL",
@@ -209,7 +213,7 @@
       "to_id": "31682",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:10.413296+00:00",
+      "checked_at_utc": "2026-12-12T19:58:39.180174+00:00",
       "year": "2026",
       "name": "sélectif 2*18m Marsannay la Côte 12122026",
       "organizer": "Marsannay la Côte",
@@ -225,7 +229,7 @@
       "to_id": "30494",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:11.465478+00:00",
+      "checked_at_utc": "2026-12-12T19:58:40.826086+00:00",
       "year": "2026",
       "name": "Tir à 18m - Salle 2026 FLECHE PICTAVE",
       "organizer": "LA FLECHE PICTAVE",
@@ -241,7 +245,7 @@
       "to_id": "30560",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:12.569684+00:00",
+      "checked_at_utc": "2026-12-12T19:58:42.510851+00:00",
       "year": "2026",
       "name": "LES ARCHERS DU SAM",
       "organizer": "LES ARCHERS DU SAM",
@@ -257,7 +261,7 @@
       "to_id": "30751",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:13.771310+00:00",
+      "checked_at_utc": "2026-12-12T19:58:44.336298+00:00",
       "year": "2026",
       "name": "Concours salle 18m des Archers de Loos",
       "organizer": "Entente Saint Sebastien",
@@ -275,7 +279,7 @@
       "to_id": "30841",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:14.714176+00:00",
+      "checked_at_utc": "2026-12-12T19:58:45.760653+00:00",
       "year": "2026",
       "name": "Concours 2x18m GUYANCOURT 2026 + Finales",
       "organizer": "Compagnie des Archers de Guyancourt",
@@ -291,7 +295,7 @@
       "to_id": "31365",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:15.875695+00:00",
+      "checked_at_utc": "2026-12-12T19:58:47.514096+00:00",
       "year": "2026",
       "name": "Concours sélectif de Saint Nicolas de Port",
       "organizer": "La Première Compagnie des Archers Portois",
@@ -307,7 +311,7 @@
       "to_id": "31452",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:16.785481+00:00",
+      "checked_at_utc": "2026-12-12T19:58:49.200901+00:00",
       "year": "2026",
       "name": "Concours Viarmes Salle 2027",
       "organizer": "Compagnie d'arc de Viarmes",
@@ -323,7 +327,7 @@
       "to_id": "31488",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:17.697446+00:00",
+      "checked_at_utc": "2026-12-12T19:58:51.000959+00:00",
       "year": "2026",
       "name": "Compétition salle Léguevin 3x18m décembre 2026",
       "organizer": "Les Archers Léguevinois",
@@ -341,7 +345,7 @@
       "to_id": "31660",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:18.627579+00:00",
+      "checked_at_utc": "2026-12-12T19:58:52.261393+00:00",
       "year": "2026",
       "name": "COMPETITION CHOCOLAT",
       "organizer": "LES ARCHERS SAINT MARTINOIS",
@@ -359,7 +363,7 @@
       "to_id": "31687",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:19.660318+00:00",
+      "checked_at_utc": "2026-12-12T19:58:53.508034+00:00",
       "year": "2026",
       "name": "Concours Selectif La Fère - Tir à 18m - 2026",
       "organizer": "Compagnie de Tir à l'Arc La Fère",
@@ -375,7 +379,7 @@
       "to_id": "31741",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:20.764142+00:00",
+      "checked_at_utc": "2026-12-12T19:58:55.187089+00:00",
       "year": "2026",
       "name": "TIR A 18M LIFFRE",
       "organizer": "LES ARCHERS DE LIFFRE",
@@ -391,7 +395,7 @@
       "to_id": "31747",
       "country": "FRA",
       "entries_status": "published",
-      "checked_at_utc": "2026-12-12T04:26:22.021376+00:00",
+      "checked_at_utc": "2026-12-12T19:58:56.887145+00:00",
       "year": "2026",
       "name": "2X18M NEUILLY SUR MARNE",
       "organizer": "NEUILLY SUR MARNE",
@@ -1191,7 +1195,7 @@
       "to_id": "31449",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:23.119569+00:00",
+      "checked_at_utc": "2026-12-12T19:58:58.504142+00:00",
       "year": "2026",
       "name": "Tournoi 18m - Compagnie Héraclès",
       "organizer": "Compagnie Héraclès de Villeurbanne",
@@ -1206,10 +1210,26 @@
       "stale": true
     },
     {
+      "to_id": "31785",
+      "country": "FRA",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-12T19:58:59.752491+00:00",
+      "year": "2026",
+      "name": "Concours de Tir en salle 2X18m 16 décembre 2026",
+      "organizer": "Les Archers de Saint loup",
+      "date_text": "16 Dec",
+      "end_date": "2026-12-16",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31785",
+      "ena_url": "https://www.ianseo.net/TourData/2026/31785/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2026/31785/IC.php",
+      "entries_count": 0,
+      "entries": []
+    },
+    {
       "to_id": "30400",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:24.060900+00:00",
+      "checked_at_utc": "2026-12-12T19:59:01.164326+00:00",
       "year": "2026",
       "name": "Challenge Néo-licenciés 1 2027",
       "organizer": "FFTA",
@@ -1225,7 +1245,7 @@
       "to_id": "31369",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:26.702864+00:00",
+      "checked_at_utc": "2026-12-12T19:59:04.365730+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m",
       "organizer": "Rennes Cie",
@@ -1243,7 +1263,7 @@
       "to_id": "31278",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:27.645660+00:00",
+      "checked_at_utc": "2026-12-12T19:59:05.593884+00:00",
       "year": "2026",
       "name": "SUD OUEST OPEN 2026",
       "organizer": "LES ARCHERS DE BOE | L'ARC AUSCITAIN",
@@ -1258,8 +1278,8 @@
     {
       "to_id": "30879",
       "country": "FRA",
-      "entries_status": "published",
-      "checked_at_utc": "2026-12-12T04:26:28.849024+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-12T19:59:07.143477+00:00",
       "year": "2026",
       "name": "Salle d'ESBLY 2026",
       "organizer": "COMPAGNIE D'ARC D'ESBLY",
@@ -1268,2553 +1288,14 @@
       "details_url": "https://www.ianseo.net/Details.php?toId=30879",
       "ena_url": "https://www.ianseo.net/TourData/2026/30879/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/30879/IC.php",
-      "entries_count": 282,
-      "entries": [
-        {
-          "name": "ABDALLAH Fanny",
-          "club": "0894256 - CRETEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "ADAMIDES Selene",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "AKSOY Ilyas",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "ALLAM Michel",
-          "club": "0894264 - VINCENNES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "ANDING-MALANDIN Laetitia",
-          "club": "0875004 - PARIS ARC 18 LA CHAPELLE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "ARTIGOLE Sebastien",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BARONE Michael",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BARRES Yann",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "BARRET Jean-Marc",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BARRET Mathieu",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BARTOLINI Florence",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "BATISTA OSTROWSKI Rafael",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "BATTISTINI Christophe",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BENSOUSSAN Anne-Laure",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "BERNARD Catherine",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "BERTIN Gregory",
-          "club": "0610019 - ARCIS SUR AUBE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "BIDAUD Yves",
-          "club": "0877032 - MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BIERRY Melanie",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "BLADOU Martine",
-          "club": "0877029 - PONTAULT COMBAULT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "BONALD Antoine",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "BONTEMPS Herve",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "BOUCHAND Caroline",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "BOULLIOU Eloine",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "BOUNMY Thibaut",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "BRIDARD Yann",
-          "club": "0894264 - VINCENNES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "BROSSE Nicolas",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "BROSSE Nicolas",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "BRUNI Oriane",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "CALVET Julien",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "CAMPION Clara",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "CAMPION Clara",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "CAMPION Paul",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "CAMPION Paul",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "CARTALADE Timeo",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "CASSESE Enzo",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "CASSESE Enzo",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "CHABRAISON Eric",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "CHABROL Gabrielle",
-          "club": "0892193 - RUEIL MALMAISON STAR",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "CHAFFAUX Thibaud",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "CHAPELLE Gilbert",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "CHARNIER Philippe",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "CHEBAUX Stephane",
-          "club": "0877091 - SAINT PATHUS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "CHEVILLET Alice",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "CHIATANTE Giovanni",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "CICHOSTEPSKI Robert",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "COHIC Didier",
-          "club": "0877039 - CREGY LES MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "CORCY Jonathan",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "CORCY Jonathan",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "CORNU Jean-Michel",
-          "club": "0760224 - NANTEUIL LE HAUDOUIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "CORREIA Mario",
-          "club": "0894247 - CHENNEVIERES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "COSTA Antoine",
-          "club": "0877092 - FUBLAINES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "COSTA Gabriel",
-          "club": "0877092 - FUBLAINES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "COUPE Quentin",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "COUPE Quentin",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "COUPE Quentin",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "COUTZAC Sophie",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "CUVELIER Cassandra",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "DALICIER Olivier",
-          "club": "0877029 - PONTAULT COMBAULT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DANIEL-THOMAS Gabrielle",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DARRET Eve",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DARRET Louis",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DASS Achille",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DASS Ivan Alfred",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DATOUR Crystal",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DAVANNE Eric",
-          "club": "1033102 - ANDERNOS LES BAINS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DE FREITAS MENDES Nuno Filipe",
-          "club": "0893219 - CLICHY SOUS BOIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "DELAGRANDA Dominique",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "DELOMENIE Helena",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DEMIRKOL Erva",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DERIOT Christian",
-          "club": "0877057 - MOUROUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "DERIOT Eric",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DERRUETTE Mathis",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "DESRAVINES Tyssia",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DESRUTIN Clemence",
-          "club": "0894264 - VINCENNES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DHENNIN Thibault",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DIEU Pascal",
-          "club": "0877083 - VERNOU LA CELLE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DJORDJEVIC Raphael",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DJORDJEVIC Raphael",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DOGHRI Ibtissem",
-          "club": "0877032 - MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "DOMINGUES Luis",
-          "club": "0877030 - VILLEPARISIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "DRIGNY Valerie",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DUBOIS Abigaelle",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "DUPUIS Juan",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "EDY-DUGORNAY Martin",
-          "club": "0877037 - VENEUX LES SABLONS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "ELKOUCHE Myriam",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "EVRAERT Sandrine",
-          "club": "0877039 - CREGY LES MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "FEVRE Xavier",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "FILIPPONE Christelle",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "FONTAINE Emie",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "FOURMONT Gregory",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "FRARE Christophe",
-          "club": "0877076 - VERT ST DENIS - CESSON",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "GACOUGNOLLE Erwan",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GACOUGNOLLE Lou-Anne",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GADBIN Laurent",
-          "club": "0877045 - LE CHATELET EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GAILLARD Esteban",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "GALLAIS-DUTRIEZ Alban",
-          "club": "0894254 - FONTENAY S/BOIS 1ER CIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GALLAIS-DUTRIEZ Alexandra",
-          "club": "0894254 - FONTENAY S/BOIS 1ER CIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GALY Melyssandre",
-          "club": "0702080 - ESSOMES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "GARENNE Martin",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GARNIER Emilie",
-          "club": "0891175 - DRAVEIL SENART",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "GARRIGUES Marie",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GARRIGUES Marie",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Alexis",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Alexis",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Alexis",
-          "club": "0895293 - SARCELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Ingrid",
-          "club": "0877076 - VERT ST DENIS - CESSON",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Ingrid",
-          "club": "0877076 - VERT ST DENIS - CESSON",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GAUTIER Maurice",
-          "club": "0877076 - VERT ST DENIS - CESSON",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GELIN Nina",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "GHILBERT-SIMON Auxane",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GILBERT Jacques",
-          "club": "0895274 - SANNOIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "GIROU Stephanie",
-          "club": "0893225 - NEUILLY SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GODON Maxime",
-          "club": "0877062 - CLAYE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "GOMES Carlos",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "GREINSCHGL Julien",
-          "club": "0877032 - MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "GRISOLET Angelique",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "GUERRIERI--EA Vincent",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "GUIBE Gwenmael",
-          "club": "0877045 - LE CHATELET EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "GUIBERT Julien",
-          "club": "0893240 - PANTIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HABRAN Franck",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HACHEMI Rhamid",
-          "club": "0878097 - GARGENVILLE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "HARDOUIN Cyrille",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "HARDOUIN Manon",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "HAUBEN Laetitia",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HEMONET Dorian",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "HERANVAL Sabine",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "HERRERA Gilles",
-          "club": "0894247 - CHENNEVIERES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "HORNEZ Nolan",
-          "club": "0877092 - FUBLAINES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HORNEZ Stephane",
-          "club": "0877092 - FUBLAINES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HOULLEBEY Kevin",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "HOUNZA Audrey",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "HOUSSIN Sophie",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "HUARD DE JORNA Marie-Amelie",
-          "club": "0893240 - PANTIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "HUGUENIN Alexia",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "HUMANN Emilien",
-          "club": "0894264 - VINCENNES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "HUYNH TRINH Thang",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "HUYNH TRINH Thang",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "IANNI Helene",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "ISAMBARD Didier",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "JACQUELINE Maxime",
-          "club": "0760171 - COMPIEGNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "JACQUIN Ethan",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "JACQUIN Loic",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "JEANNEY Martial",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "JENNEPIN Pierre-Alain",
-          "club": "0877083 - VERNOU LA CELLE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "JURADO Eric",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "JURADO Eric",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "JURADO Nathalie",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "JURADO Nathalie",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "KIS Christelle",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LACOUR Tom",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LACOURCELLE Ingrid",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LAMBERT Eleonore",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LAMBERT Lysiane",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LANOIS Julien",
-          "club": "0877073 - COMPAGNIE D'ARC LE PIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LATAPY Alice",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LATAPY Amelie",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "LATAPY Camille",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LE HERISSE Matthias",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LE LEZ Jean-Marc",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LECLAIRE Thierry",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LEE Carine",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LEFEVRE Christophe",
-          "club": "0877062 - CLAYE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "LEGEAY Marc",
-          "club": "0894256 - CRETEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LEGER Sandra",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LEGRAIN Annabel",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LEGRAIN Annabel",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "LEGRAIN Annabel",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LEMAIRE Corinne",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LEMAIRE Guillaume",
-          "club": "0894261 - NOGENT S/MARNE 1ER",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LEMAIRE Penelope",
-          "club": "0894261 - NOGENT S/MARNE 1ER",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LENOIR Jacques",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LENOIR Jerome",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LENTZ Frederic",
-          "club": "0894243 - ST GEORGES LE PERREUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LERCHE Antonine",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "LEROY Arnaud",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LEROY Guillaume",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "LEROY Stephane",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LEROY Stephane",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LETERRIER Laurent",
-          "club": "0894247 - CHENNEVIERES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LEVEQUE Casilde",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "LEVI Ophelia",
-          "club": "0877045 - LE CHATELET EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "LIBERT Eric",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LIBERT Karin",
-          "club": "0702080 - ESSOMES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LOGANATHAN Hamsana",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LOISEAU Sandrine",
-          "club": "0893219 - CLICHY SOUS BOIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LOMBARD Maxime",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "LOMBARD Maxime",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "LONGATTE Frederic",
-          "club": "0877083 - VERNOU LA CELLE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "LOTITO Michel",
-          "club": "0877057 - MOUROUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "LOTITO Mickael",
-          "club": "0877057 - MOUROUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "M'HEDBI-EDOUARD Enzo",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "M'LIK Hanna",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "M'LIK Naim",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "MADOURI Myriam",
-          "club": "0877088 - DAMPMART",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "MAHOUDAUX Gerald",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "MALLOT Julien",
-          "club": "0893240 - PANTIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "MARCHAL Maxence",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "MARCHAND Max",
-          "club": "0877078 - LAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "MARIAGE Valentin",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "MARIAGE Valentin",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "MARTINS Jennifer",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "MARTINS Jennifer",
-          "club": "0877059 - BUSSY ST GEORGES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "MARTZ Patricia",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "MEILLAN Malo",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "MEILLAN Margot",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "MEILLAN Pascal",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "METAJ-LEVINE Deshira",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "MEURA Sebastien",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "MONTENOISE Guy",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "MORVAN Denis",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "MOUTON Michel",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "NAIL--DEBUT Sasha",
-          "club": "0877029 - PONTAULT COMBAULT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "NANOTTI Emmanuel",
-          "club": "0877054 - LE MEE SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "NEY DELUNSCH Jules",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "NICOLAS Quentin",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "NIEAUX Christophe",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "NOEL Cedric",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "NOEL Elise",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "NOEL Mathieu",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "OURASITH Liam",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "PALLINI Cedric",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "PALLINI Milena",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "PASQUET Valerie",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "PEDRO Antony",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "PELC Franzy",
-          "club": "0877041 - CHELLES",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "PERAUD Marie",
-          "club": "0893237 - COUBRON VAUJOURS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "PETIT Marine",
-          "club": "0877043 - CHAUMES EN BRIE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "PHILIBERT David",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "PIAVOUX Marc",
-          "club": "0877044 - CHAMPS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "PIETRI Apolline",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "PINNA Jean-Louis",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "PINTART Gregory",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "POCHELU Gilles",
-          "club": "0877031 - BOIS LE ROI",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "POP Cezar Stefan",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "POTTIER-LANOIS Delphine",
-          "club": "0877073 - COMPAGNIE D'ARC LE PIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "PREVOST Damien",
-          "club": "0877044 - CHAMPS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "PRUDHOMME Arnaud",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "QUELLIER Jean-Philippe",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "RAVAUDET Jeremy",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "RAYNAUD Amaury",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "REGEASSE Alain",
-          "club": "0877086 - QUINCY VOISINS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "REIGOTA Manon",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "RENAULD Patricia",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "RENAULT David",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "RENAULT Laetitia",
-          "club": "0877072 - BRIE COMTE ROBERT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "RICHARD Julie",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "RIFAUT Nicolas",
-          "club": "0877037 - VENEUX LES SABLONS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "RIVARD Daniel",
-          "club": "0877058 - SOUILLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "ROUSSEL Quentin",
-          "club": "0877063 - NANGIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "ROUTIER Pascal",
-          "club": "0702080 - ESSOMES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "SALONDY Oceane",
-          "club": "0891175 - DRAVEIL SENART",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "SAROCHUS Blandine",
-          "club": "0894256 - CRETEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "SELHAMI Sakina",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "SELLIN Ewan",
-          "club": "0892193 - RUEIL MALMAISON STAR",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "SHEN Delphine",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "SIMON Alexis",
-          "club": "0893219 - CLICHY SOUS BOIS",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "SIMON Marc",
-          "club": "0891175 - DRAVEIL SENART",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "SIMONET Lea",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "SOREL Benjamin",
-          "club": "0894257 - VILLIERS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "SOUSA DE ARAUJO Sandrine",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "SUN Zoe",
-          "club": "0893227 - GAGNY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "TAOURIT Yassine",
-          "club": "0893221 - TREMBLAY EN FRANCE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "TASSEL Aline",
-          "club": "0877082 - OZOIR LA FERRIERE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "TATY-BOUANGA Jisca",
-          "club": "0877028 - TORCY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "THEBAUD Jean Claude",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 12H",
-          "time": ""
-        },
-        {
-          "name": "THEVELIN Marc",
-          "club": "0894248 - VITRY SUR SEINE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "THOMASSIER Estelle",
-          "club": "0894247 - CHENNEVIERES SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "THONGSAVATH Sarah",
-          "club": "0877044 - CHAMPS SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "TOUPART Agathe",
-          "club": "0702082 - CHARLY SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "TOUPART Veronique",
-          "club": "0702082 - CHARLY SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "TOUPART Xavier",
-          "club": "0702082 - CHARLY SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "TRINH-VAN Jean - Louis",
-          "club": "0877073 - COMPAGNIE D'ARC LE PIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "ULDRY Dorothee",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "VABRE Didier",
-          "club": "0877029 - PONTAULT COMBAULT",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 15H30",
-          "time": ""
-        },
-        {
-          "name": "VAN HOUTTE Christophe",
-          "club": "0877039 - CREGY LES MEAUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "VAN WEERT Dominique",
-          "club": "0877040 - SAINT GERMAIN SUR MORIN",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "VERNIERE Lionel",
-          "club": "0893233 - MONTFERMEIL",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "VERPLANCKE Cedric",
-          "club": "0702082 - CHARLY SUR MARNE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "DIMANCHE 8H30",
-          "time": ""
-        },
-        {
-          "name": "VIGNERON Philippe",
-          "club": "0877057 - MOUROUX",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 13H",
-          "time": ""
-        },
-        {
-          "name": "VILLOING Maxim",
-          "club": "0877080 - CONDE SAINTE LIBIAIRE",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 9H",
-          "time": ""
-        },
-        {
-          "name": "VINCHON BIENFAIT Julia",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        },
-        {
-          "name": "WEBER Katniss",
-          "club": "0877042 - ESBLY",
-          "category": "",
-          "session": "",
-          "target": "",
-          "depart": "SAMEDI 17H",
-          "time": ""
-        }
-      ]
+      "entries_count": 0,
+      "entries": []
     },
     {
       "to_id": "31110",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:30.050188+00:00",
+      "checked_at_utc": "2026-12-12T19:59:08.704494+00:00",
       "year": "2026",
       "name": "Concours de Noël de Chambray les Tours - 202612- sélectif",
       "organizer": "US Chambray Les Tours - Tir à l'Arc",
@@ -3832,7 +1313,7 @@
       "to_id": "31392",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:31.088492+00:00",
+      "checked_at_utc": "2026-12-12T19:59:09.932803+00:00",
       "year": "2026",
       "name": "2X18M BULLY LES MINES",
       "organizer": "0762275 - Bully les mines",
@@ -3850,7 +1331,7 @@
       "to_id": "31415",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:32.002084+00:00",
+      "checked_at_utc": "2026-12-12T19:59:11.258848+00:00",
       "year": "2026",
       "name": "SUD-OUEST OPEN AUCH",
       "organizer": "Arc Auscitain",
@@ -3866,7 +1347,7 @@
       "to_id": "31421",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:33.104445+00:00",
+      "checked_at_utc": "2026-12-12T19:59:12.657282+00:00",
       "year": "2026",
       "name": "TIR EN SALLE",
       "organizer": "SAINT BARTHELEMY",
@@ -3884,7 +1365,7 @@
       "to_id": "31681",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:34.059101+00:00",
+      "checked_at_utc": "2026-12-12T19:59:13.949027+00:00",
       "year": "2026",
       "name": "TOURNOI AUSCITAIN 2026 PLUS OPEN",
       "organizer": "L'ARC AUSCITAIN",
@@ -3897,10 +1378,26 @@
       "entries": []
     },
     {
+      "to_id": "31753",
+      "country": "FRA",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-12T19:59:15.548690+00:00",
+      "year": "2026",
+      "name": "Compétition 2x18m de l'Arc Club Saint-Lois",
+      "organizer": "Arc Club Saint Lois",
+      "date_text": "19-20 Dec",
+      "end_date": "2026-12-20",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31753",
+      "ena_url": "https://www.ianseo.net/TourData/2026/31753/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2026/31753/IC.php",
+      "entries_count": 0,
+      "entries": []
+    },
+    {
       "to_id": "31371",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:35.283922+00:00",
+      "checked_at_utc": "2026-12-12T19:59:16.878122+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m + Duels",
       "organizer": "Rennes Cie",
@@ -3918,7 +1415,7 @@
       "to_id": "31250",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:37.232318+00:00",
+      "checked_at_utc": "2026-12-12T19:59:19.253987+00:00",
       "year": "2027",
       "name": "Arc Open Compiègne - 2027",
       "organizer": "Les archers de Compiègne",
@@ -3936,7 +1433,7 @@
       "to_id": "31700",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:38.322702+00:00",
+      "checked_at_utc": "2026-12-12T19:59:20.501516+00:00",
       "year": "2027",
       "name": "Tir en salle - Débutants - La Compagnie des Archers du Parc",
       "organizer": "CIE DES ARCHERS DU PARC",
@@ -3954,7 +1451,7 @@
       "to_id": "30878",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:39.266906+00:00",
+      "checked_at_utc": "2026-12-12T19:59:21.745620+00:00",
       "year": "2027",
       "name": "Tir à 18m - Valide + Para - Janvier",
       "organizer": "Compagnie d'Arc de Vedène",
@@ -3972,7 +1469,7 @@
       "to_id": "31653",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:40.277965+00:00",
+      "checked_at_utc": "2026-12-12T19:59:23.011193+00:00",
       "year": "2027",
       "name": "Tir à 18 m - Sélectif pour les championnats de France",
       "organizer": "CIE DES ARCHERS DU PARC",
@@ -3988,7 +1485,7 @@
       "to_id": "31332",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:41.414057+00:00",
+      "checked_at_utc": "2026-12-12T19:59:24.449824+00:00",
       "year": "2027",
       "name": "Toulouse TAC rencontre jeunes 9 janvier 2027",
       "organizer": "1131081 - Toulouse TAC",
@@ -4006,7 +1503,7 @@
       "to_id": "31651",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:42.354336+00:00",
+      "checked_at_utc": "2026-12-12T19:59:25.677443+00:00",
       "year": "2027",
       "name": "CONCOURS 18 M ATAC + DUEL JEUNES",
       "organizer": "CHENOVE",
@@ -4024,7 +1521,7 @@
       "to_id": "31699",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:43.317042+00:00",
+      "checked_at_utc": "2026-12-12T19:59:26.922624+00:00",
       "year": "2027",
       "name": "CHAMPIONNAT DE L'YONNE JEUNES 2X18M",
       "organizer": "SAINT MARTIN ARCHERS CLUB",
@@ -4042,7 +1539,7 @@
       "to_id": "29804",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:44.239117+00:00",
+      "checked_at_utc": "2026-12-12T19:59:28.168309+00:00",
       "year": "2027",
       "name": "Carcassonne - concours sélectif 2 x 18 m",
       "organizer": "Carcassonne",
@@ -4060,7 +1557,7 @@
       "to_id": "31237",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:45.154639+00:00",
+      "checked_at_utc": "2026-12-12T19:59:29.437681+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
       "organizer": "1134135 - Les Archers de Pérols",
@@ -4076,7 +1573,7 @@
       "to_id": "31399",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:46.108912+00:00",
+      "checked_at_utc": "2026-12-12T19:59:30.740840+00:00",
       "year": "2027",
       "name": "18m Toulouse TAC janvier 2027",
       "organizer": "1131081 Toulouse TAC",
@@ -4092,7 +1589,7 @@
       "to_id": "31531",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:47.152489+00:00",
+      "checked_at_utc": "2026-12-12T19:59:32.174139+00:00",
       "year": "2027",
       "name": "2X18M SAINT MARTIN ARCHERS CLUB",
       "organizer": "SAINT MARTIN ARCHERS CLUB",
@@ -4108,7 +1605,7 @@
       "to_id": "31652",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:48.296885+00:00",
+      "checked_at_utc": "2026-12-12T19:59:33.583525+00:00",
       "year": "2027",
       "name": "CONCOURS 18 M ATAC + DUELS BLASONS DE 40",
       "organizer": "CHENOVE",
@@ -4126,7 +1623,7 @@
       "to_id": "30840",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:49.259466+00:00",
+      "checked_at_utc": "2026-12-12T19:59:34.790542+00:00",
       "year": "2027",
       "name": "CONCOURS SELECTIF 2X18M - CHAMPIONNAT DU VAR",
       "organizer": "Les Archers des Six Lances",
@@ -4142,7 +1639,7 @@
       "to_id": "31020",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:50.469134+00:00",
+      "checked_at_utc": "2026-12-12T19:59:36.202462+00:00",
       "year": "2027",
       "name": "Tir en salle 2027 - Villers-Bretonneux",
       "organizer": "VILLERS-BRETONNEUX",
@@ -4158,7 +1655,7 @@
       "to_id": "31145",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:51.588013+00:00",
+      "checked_at_utc": "2026-12-12T19:59:37.656145+00:00",
       "year": "2027",
       "name": "Concours salle 2x18m - Arc En Ciel Saint Priest",
       "organizer": "Arc En Ciel Saint Priest",
@@ -4176,7 +1673,7 @@
       "to_id": "31338",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:52.546197+00:00",
+      "checked_at_utc": "2026-12-12T19:59:38.936633+00:00",
       "year": "2027",
       "name": "Concours Salle 9-10 Janvier 2027 LA FLECHE",
       "organizer": "COMPAGNIE D'ARC DE LA FLECHE",
@@ -4194,7 +1691,7 @@
       "to_id": "31381",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:53.454720+00:00",
+      "checked_at_utc": "2026-12-12T19:59:40.194356+00:00",
       "year": "2027",
       "name": "MIRAMAS CRAU",
       "organizer": "MIRAMAS CRAU",
@@ -4210,7 +1707,7 @@
       "to_id": "31422",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:54.529787+00:00",
+      "checked_at_utc": "2026-12-12T19:59:41.641565+00:00",
       "year": "2027",
       "name": "TIR EN SALLE",
       "organizer": "SAINT MARTIN",
@@ -4228,7 +1725,7 @@
       "to_id": "31508",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:26:55.413128+00:00",
+      "checked_at_utc": "2026-12-12T19:59:42.890128+00:00",
       "year": "2027",
       "name": "CD salle 2026",
       "organizer": "Biscarrosse Olympique",
@@ -4244,7 +1741,7 @@
       "to_id": "31511",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:56.449223+00:00",
+      "checked_at_utc": "2026-12-12T19:59:44.161862+00:00",
       "year": "2027",
       "name": "Châteauroux Concours 2x18m 9-10 Janvier",
       "organizer": "1ère Compagnie de Tir a l'Arc de Châteauroux",
@@ -4262,7 +1759,7 @@
       "to_id": "31767",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:57.377601+00:00",
+      "checked_at_utc": "2026-12-12T19:59:45.376149+00:00",
       "year": "2027",
       "name": "Fronton 18m 2027",
       "organizer": "Les Archers Frontonnais",
@@ -4273,13 +1770,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31767/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 404: Not Found",
+      "stale": true
     },
     {
       "to_id": "31782",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:58.382044+00:00",
+      "checked_at_utc": "2026-12-12T19:59:46.732649+00:00",
       "year": "2027",
       "name": "2x18m tir en salle de la Flèche d'Argent",
       "organizer": "La Flèche d'Argent",
@@ -4290,13 +1788,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31782/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 404: Not Found",
+      "stale": true
     },
     {
       "to_id": "31326",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:26:59.289099+00:00",
+      "checked_at_utc": "2026-12-12T19:59:47.933624+00:00",
       "year": "2027",
       "name": "Concours Débutants Adultes - Seine et Marne",
       "organizer": "Les Archers de Torcy / CD77",
@@ -4314,7 +1813,7 @@
       "to_id": "31307",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:27:00.255186+00:00",
+      "checked_at_utc": "2026-12-12T19:59:49.153991+00:00",
       "year": "2027",
       "name": "Tir à 18 m sélectif",
       "organizer": "Compagnie d'arc de Brouchy",
@@ -4330,7 +1829,7 @@
       "to_id": "31325",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:01.310587+00:00",
+      "checked_at_utc": "2026-12-12T19:59:50.594543+00:00",
       "year": "2027",
       "name": "Championnat Départemental Jeunes - Seine et Marne - Tir à 18m",
       "organizer": "Les Archers de Torcy / CD77",
@@ -4348,7 +1847,7 @@
       "to_id": "31489",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:27:02.236164+00:00",
+      "checked_at_utc": "2026-12-12T19:59:51.845605+00:00",
       "year": "2027",
       "name": "CONCOURS FRANÇOIS BRAUN",
       "organizer": "LES ARCHERS DU COLOMBIER",
@@ -4364,7 +1863,7 @@
       "to_id": "31491",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:03.336347+00:00",
+      "checked_at_utc": "2026-12-12T19:59:53.284042+00:00",
       "year": "2027",
       "name": "Championnat Départemental 94 Tir à 18m",
       "organizer": "US Villejuif",
@@ -4379,10 +1878,27 @@
       "stale": true
     },
     {
+      "to_id": "31672",
+      "country": "FRA",
+      "entries_status": "error",
+      "checked_at_utc": "2026-12-12T19:59:54.491512+00:00",
+      "year": "2027",
+      "name": "Concours Salle 2x18m L'Isle d'Abeau Arc Club 2026",
+      "organizer": "L'Isle d'Abeau Arc Club",
+      "date_text": "16-17 Jan",
+      "end_date": "2027-01-17",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31672",
+      "ena_url": "https://www.ianseo.net/TourData/2027/31672/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/31672/IC.php",
+      "entries_count": 0,
+      "entries": [],
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
       "to_id": "31770",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:04.297459+00:00",
+      "checked_at_utc": "2026-12-12T19:59:55.757491+00:00",
       "year": "2027",
       "name": "Final Approach et 2x18 Janvier 2027",
       "organizer": "ARC CLUB DE BLAGNAC",
@@ -4393,13 +1909,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31770/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found"
+      "error": "HTTP Error 404: Not Found",
+      "stale": true
     },
     {
       "to_id": "31423",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:05.235268+00:00",
+      "checked_at_utc": "2026-12-12T19:59:57.094331+00:00",
       "year": "2027",
       "name": "TIR EN EXTERIEUR",
       "organizer": "GOSIER",
@@ -4417,7 +1934,7 @@
       "to_id": "31324",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:06.135618+00:00",
+      "checked_at_utc": "2026-12-12T19:59:58.350986+00:00",
       "year": "2027",
       "name": "Championnat Départemental Adultes & Para - Seine et Marne - Tir à 18m",
       "organizer": "Compagnie d'Arc de St Germain sur Morin - Val d'Europe / CD77",
@@ -4435,7 +1952,7 @@
       "to_id": "31552",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:27:07.036601+00:00",
+      "checked_at_utc": "2026-12-12T19:59:59.582316+00:00",
       "year": "2027",
       "name": "Championnat Départemental Salle Jeunes 2027",
       "organizer": "Compagnie Brignolaise de Tir à l'Arc",
@@ -4451,7 +1968,7 @@
       "to_id": "31238",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:27:08.106342+00:00",
+      "checked_at_utc": "2026-12-12T20:00:00.904170+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
       "organizer": "1134135 - Les Archers de Pérols",
@@ -4467,7 +1984,7 @@
       "to_id": "31724",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:09.382109+00:00",
+      "checked_at_utc": "2026-12-12T20:00:02.223865+00:00",
       "year": "2027",
       "name": "CASTELSARRASIN 2x18m 4 mises 30-31 janvier 2027",
       "organizer": "1182219 - LES ARCHERS DE CASTELSARRASIN",
@@ -4485,7 +2002,7 @@
       "to_id": "31521",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:10.324650+00:00",
+      "checked_at_utc": "2026-12-12T20:00:03.422016+00:00",
       "year": "2027",
       "name": "Championnat de France Universitaire 2027",
       "organizer": "FFSU / FFTA",
@@ -4503,7 +2020,7 @@
       "to_id": "30610",
       "country": "FRA",
       "entries_status": "not_published",
-      "checked_at_utc": "2026-12-12T04:27:11.268269+00:00",
+      "checked_at_utc": "2026-12-12T20:00:04.682026+00:00",
       "year": "2027",
       "name": "VEGAS LE SAUNIER 2027",
       "organizer": "1ERE CIE DES ARCHERS DE MONTCIEL",
@@ -4519,7 +2036,7 @@
       "to_id": "30503",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:12.457776+00:00",
+      "checked_at_utc": "2026-12-12T20:00:06.238937+00:00",
       "year": "2027",
       "name": "Championnat de France Jeune Tir à 18m 2027",
       "organizer": "Comité Départemental du Finistère / FFTA",
@@ -4537,7 +2054,7 @@
       "to_id": "30724",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:13.371234+00:00",
+      "checked_at_utc": "2026-12-12T20:00:07.445468+00:00",
       "year": "2027",
       "name": "Championnat de France Adulte Tir à 18m 2027",
       "organizer": "Cie d'Arc d'Yzeure / FFTA",
@@ -4555,7 +2072,7 @@
       "to_id": "30401",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:14.341667+00:00",
+      "checked_at_utc": "2026-12-12T20:00:08.734109+00:00",
       "year": "2027",
       "name": "Challenge Néo-licenciés 2 2027",
       "organizer": "FFTA",
@@ -4573,7 +2090,7 @@
       "to_id": "31158",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-12T04:27:15.286486+00:00",
+      "checked_at_utc": "2026-12-12T20:00:10.005716+00:00",
       "year": "2027",
       "name": "St'Av Archery Cup Compétition sélective avec poules et phases finales",
       "organizer": "Club des archers de Saint-Avertin Sports",
