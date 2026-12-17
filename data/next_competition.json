@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T16:49:30.875186+00:00",
+  "generated_at_utc": "2026-12-17T20:58:55.950686+00:00",
   "today": "2026-12-17",
   "country": "FRA",
   "keywords": [
@@ -8,16 +8,7 @@
   ],
   "found": false,
   "message": "Aucune competition future avec inscrits du club recherche trouvee pour le moment.",
-  "checked_candidates": 0,
-  "errors": [
-    {
-      "year": 2026,
-      "message": "<urlopen error timed out>"
-    },
-    {
-      "year": 2027,
-      "message": "<urlopen error timed out>"
-    }
-  ],
-  "coverage_status": "partial"
+  "checked_candidates": 60,
+  "errors": [],
+  "coverage_status": "published_entries_only"
 }

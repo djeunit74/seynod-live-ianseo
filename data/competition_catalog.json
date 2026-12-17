@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T16:50:51.354969+00:00",
+  "generated_at_utc": "2026-12-17T21:00:19.860046+00:00",
   "country": "FRA",
   "years": [
     2026,
@@ -8,12 +8,140 @@
   "count": 60,
   "errors": [
     {
-      "year": 2026,
-      "message": "<urlopen error timed out>"
+      "to_id": "31110",
+      "message": "HTTP Error 404: Not Found"
     },
     {
-      "year": 2027,
-      "message": "<urlopen error timed out>"
+      "to_id": "31392",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31421",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31837",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31371",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31250",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31700",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31651",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31699",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "29804",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31652",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31301",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31338",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31422",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31511",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31767",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31782",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31326",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31325",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31455",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31491",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31672",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31800",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31813",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31423",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31324",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31802",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31724",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31792",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31521",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "30503",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "30724",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "30401",
+      "message": "HTTP Error 404: Not Found"
+    },
+    {
+      "to_id": "31158",
+      "message": "HTTP Error 404: Not Found"
     }
   ],
   "coverage_status": "partial",
@@ -22,8 +150,8 @@
     {
       "to_id": "30400",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:29.322891+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:58:57.400200+00:00",
       "year": "2026",
       "name": "Challenge Néo-licenciés 1 2027",
       "organizer": "FFTA",
@@ -33,15 +161,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/30400/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/30400/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31369",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:32.621498+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:00.251916+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m",
       "organizer": "Rennes Cie",
@@ -51,15 +177,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31369/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31369/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31278",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:35.180628+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:01.827436+00:00",
       "year": "2026",
       "name": "SUD OUEST OPEN 2026",
       "organizer": "LES ARCHERS DE BOE | L'ARC AUSCITAIN",
@@ -69,15 +193,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31278/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31278/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "30879",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:36.966642+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:03.400768+00:00",
       "year": "2026",
       "name": "Salle d'ESBLY 2026",
       "organizer": "COMPAGNIE D'ARC D'ESBLY",
@@ -87,15 +209,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/30879/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/30879/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31110",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:38.626679+00:00",
+      "checked_at_utc": "2026-12-17T20:59:04.863973+00:00",
       "year": "2026",
       "name": "Concours de Noël de Chambray les Tours - 202612- sélectif",
       "organizer": "US Chambray Les Tours - Tir à l'Arc",
@@ -106,14 +226,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31110/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31392",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:40.025387+00:00",
+      "checked_at_utc": "2026-12-17T20:59:06.096436+00:00",
       "year": "2026",
       "name": "2X18M BULLY LES MINES",
       "organizer": "0762275 - Bully les mines",
@@ -124,14 +244,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31392/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31415",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:41.099368+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:07.733222+00:00",
       "year": "2026",
       "name": "SUD-OUEST OPEN AUCH",
       "organizer": "Arc Auscitain",
@@ -141,15 +261,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31415/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31415/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31421",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:42.545275+00:00",
+      "checked_at_utc": "2026-12-17T20:59:09.341726+00:00",
       "year": "2026",
       "name": "TIR EN SALLE",
       "organizer": "SAINT BARTHELEMY",
@@ -160,14 +278,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31421/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31681",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:43.878276+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:10.474363+00:00",
       "year": "2026",
       "name": "TOURNOI AUSCITAIN 2026 PLUS OPEN",
       "organizer": "L'ARC AUSCITAIN",
@@ -177,15 +295,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31681/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31681/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31753",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:46.179191+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:11.762178+00:00",
       "year": "2026",
       "name": "Compétition 2x18m de l'Arc Club Saint-Lois",
       "organizer": "Arc Club Saint Lois",
@@ -195,15 +311,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31753/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31753/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31837",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:47.705762+00:00",
+      "checked_at_utc": "2026-12-17T20:59:13.171681+00:00",
       "year": "2026",
       "name": "Concours 2x18m",
       "organizer": "CSL 11 RAMA SAINT AUBIN DU CORMIER",
@@ -214,14 +328,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31837/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31371",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:49.409740+00:00",
+      "checked_at_utc": "2026-12-17T20:59:14.479398+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m + Duels",
       "organizer": "Rennes Cie",
@@ -232,14 +346,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31371/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31250",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:51.618814+00:00",
+      "checked_at_utc": "2026-12-17T20:59:17.141885+00:00",
       "year": "2027",
       "name": "Arc Open Compiègne - 2027",
       "organizer": "Les archers de Compiègne",
@@ -250,14 +364,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31250/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31700",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:52.934004+00:00",
+      "checked_at_utc": "2026-12-17T20:59:18.280558+00:00",
       "year": "2027",
       "name": "Tir en salle - Débutants - La Compagnie des Archers du Parc",
       "organizer": "CIE DES ARCHERS DU PARC",
@@ -268,14 +382,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31700/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "30878",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:54.486546+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:19.396511+00:00",
       "year": "2027",
       "name": "Tir à 18m - Valide + Para - Janvier",
       "organizer": "Compagnie d'Arc de Vedène",
@@ -285,15 +399,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30878/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30878/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31653",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:56.610148+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:20.732833+00:00",
       "year": "2027",
       "name": "Tir à 18 m - Sélectif pour les championnats de France",
       "organizer": "CIE DES ARCHERS DU PARC",
@@ -303,15 +415,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31653/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31653/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31332",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:58.590579+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:22.050940+00:00",
       "year": "2027",
       "name": "Toulouse TAC rencontre jeunes 9 janvier 2027",
       "organizer": "1131081 - Toulouse TAC",
@@ -321,15 +431,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31332/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31332/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31651",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:26:59.932295+00:00",
+      "checked_at_utc": "2026-12-17T20:59:23.065352+00:00",
       "year": "2027",
       "name": "CONCOURS 18 M ATAC + DUEL JEUNES",
       "organizer": "CHENOVE",
@@ -340,14 +448,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31651/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31699",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:01.917902+00:00",
+      "checked_at_utc": "2026-12-17T20:59:24.223091+00:00",
       "year": "2027",
       "name": "CHAMPIONNAT DE L'YONNE JEUNES 2X18M",
       "organizer": "SAINT MARTIN ARCHERS CLUB",
@@ -358,14 +466,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31699/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "29804",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:03.130550+00:00",
+      "checked_at_utc": "2026-12-17T20:59:25.333166+00:00",
       "year": "2027",
       "name": "Carcassonne - concours sélectif 2 x 18 m",
       "organizer": "Carcassonne",
@@ -376,14 +484,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/29804/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31237",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:04.244852+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:26.634290+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
       "organizer": "1134135 - Les Archers de Pérols",
@@ -393,15 +501,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31237/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31237/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31399",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:05.922193+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:27.936081+00:00",
       "year": "2027",
       "name": "18m Toulouse TAC janvier 2027",
       "organizer": "1131081 Toulouse TAC",
@@ -411,15 +517,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31399/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31399/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31531",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:07.976461+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:29.219390+00:00",
       "year": "2027",
       "name": "2X18M SAINT MARTIN ARCHERS CLUB",
       "organizer": "SAINT MARTIN ARCHERS CLUB",
@@ -429,15 +533,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31531/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31531/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31652",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:10.248384+00:00",
+      "checked_at_utc": "2026-12-17T20:59:30.479587+00:00",
       "year": "2027",
       "name": "CONCOURS 18 M ATAC + DUELS BLASONS DE 40",
       "organizer": "CHENOVE",
@@ -448,14 +550,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31652/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31821",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:11.582973+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:31.492187+00:00",
       "year": "2027",
       "name": "Rencontre DEBUTANTS SALLE 2027",
       "organizer": "ARCHERS DE RIPAILLE",
@@ -465,15 +567,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31821/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31821/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "30840",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:12.779391+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:32.806984+00:00",
       "year": "2027",
       "name": "CONCOURS SELECTIF 2X18M - CHAMPIONNAT DU VAR",
       "organizer": "Les Archers des Six Lances",
@@ -483,15 +583,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30840/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30840/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31020",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:14.527003+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:34.239936+00:00",
       "year": "2027",
       "name": "Tir en salle 2027 - Villers-Bretonneux",
       "organizer": "VILLERS-BRETONNEUX",
@@ -501,15 +599,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31020/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31020/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31145",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:16.514550+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:35.812880+00:00",
       "year": "2027",
       "name": "Concours salle 2x18m - Arc En Ciel Saint Priest",
       "organizer": "Arc En Ciel Saint Priest",
@@ -519,15 +615,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31145/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31145/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31301",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:18.045668+00:00",
+      "checked_at_utc": "2026-12-17T20:59:37.306147+00:00",
       "year": "2027",
       "name": "Concours Salle 18m",
       "organizer": "Archers Club Marmandais",
@@ -538,14 +632,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31301/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31338",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:19.459323+00:00",
+      "checked_at_utc": "2026-12-17T20:59:38.611215+00:00",
       "year": "2027",
       "name": "Concours Salle 9-10 Janvier 2027 LA FLECHE",
       "organizer": "COMPAGNIE D'ARC DE LA FLECHE",
@@ -556,14 +650,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31338/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31381",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:20.901645+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:39.681191+00:00",
       "year": "2027",
       "name": "MIRAMAS CRAU",
       "organizer": "MIRAMAS CRAU",
@@ -573,15 +667,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31381/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31381/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31422",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:22.281442+00:00",
+      "checked_at_utc": "2026-12-17T20:59:40.924250+00:00",
       "year": "2027",
       "name": "TIR EN SALLE",
       "organizer": "SAINT MARTIN",
@@ -592,14 +684,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31422/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31508",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:23.732655+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:42.248750+00:00",
       "year": "2027",
       "name": "CD salle 2026",
       "organizer": "Biscarrosse Olympique",
@@ -609,15 +701,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31508/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31508/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31511",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:25.232264+00:00",
+      "checked_at_utc": "2026-12-17T20:59:43.320237+00:00",
       "year": "2027",
       "name": "Châteauroux Concours 2x18m 9-10 Janvier",
       "organizer": "1ère Compagnie de Tir a l'Arc de Châteauroux",
@@ -628,14 +718,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31511/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31767",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:26.354167+00:00",
+      "checked_at_utc": "2026-12-17T20:59:44.619561+00:00",
       "year": "2027",
       "name": "Fronton 18m 2027",
       "organizer": "Les Archers Frontonnais",
@@ -646,14 +736,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31767/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31782",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:28.088089+00:00",
+      "checked_at_utc": "2026-12-17T20:59:45.806805+00:00",
       "year": "2027",
       "name": "2x18m tir en salle de la Flèche d'Argent",
       "organizer": "La Flèche d'Argent",
@@ -664,14 +754,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31782/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31806",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:29.854039+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:46.898694+00:00",
       "year": "2027",
       "name": "TOURNOI DU LEMAN - SALLE 2027",
       "organizer": "Archers de Ripaille Thonon les Bains",
@@ -681,15 +771,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31806/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31806/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31326",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:31.638691+00:00",
+      "checked_at_utc": "2026-12-17T20:59:48.316914+00:00",
       "year": "2027",
       "name": "Concours Débutants Adultes - Seine et Marne",
       "organizer": "Les Archers de Torcy / CD77",
@@ -700,14 +788,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31326/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31307",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:33.698128+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:49.709773+00:00",
       "year": "2027",
       "name": "Tir à 18 m sélectif",
       "organizer": "Compagnie d'arc de Brouchy",
@@ -717,15 +805,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31307/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31307/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31325",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:35.112376+00:00",
+      "checked_at_utc": "2026-12-17T20:59:51.418944+00:00",
       "year": "2027",
       "name": "Championnat Départemental Jeunes - Seine et Marne - Tir à 18m",
       "organizer": "Les Archers de Torcy / CD77",
@@ -736,14 +822,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31325/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31455",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:36.635543+00:00",
+      "checked_at_utc": "2026-12-17T20:59:53.178065+00:00",
       "year": "2027",
       "name": "Championnat Départemental 93 18m",
       "organizer": "Aulnay Sous Bois",
@@ -754,14 +840,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31455/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31489",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:38.596682+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:54.945691+00:00",
       "year": "2027",
       "name": "CONCOURS FRANÇOIS BRAUN",
       "organizer": "LES ARCHERS DU COLOMBIER",
@@ -771,15 +857,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31489/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31489/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31491",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:40.512208+00:00",
+      "checked_at_utc": "2026-12-17T20:59:56.489907+00:00",
       "year": "2027",
       "name": "Championnat Départemental 94 Tir à 18m",
       "organizer": "US Villejuif",
@@ -790,14 +874,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31491/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31672",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:41.969627+00:00",
+      "checked_at_utc": "2026-12-17T20:59:57.756657+00:00",
       "year": "2027",
       "name": "Concours Salle 2x18m L'Isle d'Abeau Arc Club 2026",
       "organizer": "L'Isle d'Abeau Arc Club",
@@ -808,14 +892,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31672/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31770",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:43.259977+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T20:59:59.016335+00:00",
       "year": "2027",
       "name": "Final Approach et 2x18 Janvier 2027",
       "organizer": "ARC CLUB DE BLAGNAC",
@@ -825,15 +909,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31770/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31770/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31800",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:44.525522+00:00",
+      "checked_at_utc": "2026-12-17T21:00:00.336435+00:00",
       "year": "2027",
       "name": "Championnat Départemental du Morbihan de Tir à 18 m par équipe de club",
       "organizer": "Les Archers de Golfe",
@@ -844,14 +926,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31800/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31813",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:45.673814+00:00",
+      "checked_at_utc": "2026-12-17T21:00:01.656844+00:00",
       "year": "2027",
       "name": "CHAMPIONNAT DEPARTEMENTAL SALLE 2027 PAR EQUIPE DE CLUB",
       "organizer": "CIE DES ARCHERS DE THUIT SIGNOL",
@@ -862,14 +944,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31813/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31423",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:46.736964+00:00",
+      "checked_at_utc": "2026-12-17T21:00:03.046598+00:00",
       "year": "2027",
       "name": "TIR EN EXTERIEUR",
       "organizer": "GOSIER",
@@ -880,14 +962,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31423/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31324",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:47.862222+00:00",
+      "checked_at_utc": "2026-12-17T21:00:04.222011+00:00",
       "year": "2027",
       "name": "Championnat Départemental Adultes & Para - Seine et Marne - Tir à 18m",
       "organizer": "Compagnie d'Arc de St Germain sur Morin - Val d'Europe / CD77",
@@ -898,14 +980,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31324/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31802",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:49.107825+00:00",
+      "checked_at_utc": "2026-12-17T21:00:05.469234+00:00",
       "year": "2027",
       "name": "Championnat du Morbihan de tir 18 m Individuel et équipe Jeune",
       "organizer": "Archers de Richemont",
@@ -916,14 +998,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31802/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31552",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:50.492640+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T21:00:06.659184+00:00",
       "year": "2027",
       "name": "Championnat Départemental Salle Jeunes 2027",
       "organizer": "Compagnie Brignolaise de Tir à l'Arc",
@@ -933,15 +1015,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31552/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31552/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31238",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:51.710973+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T21:00:08.107569+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
       "organizer": "1134135 - Les Archers de Pérols",
@@ -951,15 +1031,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31238/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31238/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "31724",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:52.843592+00:00",
+      "checked_at_utc": "2026-12-17T21:00:09.602808+00:00",
       "year": "2027",
       "name": "CASTELSARRASIN 2x18m 4 mises 30-31 janvier 2027",
       "organizer": "1182219 - LES ARCHERS DE CASTELSARRASIN",
@@ -970,14 +1048,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31724/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31792",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:54.255852+00:00",
+      "checked_at_utc": "2026-12-17T21:00:10.922764+00:00",
       "year": "2027",
       "name": "Championnat Départemental Tir à 18m 2027 - CD86/Châtellerault",
       "organizer": "CD86 / C.S.A.D.- Chatellerault",
@@ -988,14 +1066,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31792/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31521",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:55.562683+00:00",
+      "checked_at_utc": "2026-12-17T21:00:12.175250+00:00",
       "year": "2027",
       "name": "Championnat de France Universitaire 2027",
       "organizer": "FFSU / FFTA",
@@ -1006,14 +1084,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31521/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "30610",
       "country": "FRA",
-      "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:57.522840+00:00",
+      "entries_status": "not_published",
+      "checked_at_utc": "2026-12-17T21:00:13.368127+00:00",
       "year": "2027",
       "name": "VEGAS LE SAUNIER 2027",
       "organizer": "1ERE CIE DES ARCHERS DE MONTCIEL",
@@ -1023,15 +1101,13 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30610/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30610/IC.php",
       "entries_count": 0,
-      "entries": [],
-      "stale": true,
-      "error": "<urlopen error timed out>"
+      "entries": []
     },
     {
       "to_id": "30503",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:27:59.437690+00:00",
+      "checked_at_utc": "2026-12-17T21:00:14.660081+00:00",
       "year": "2027",
       "name": "Championnat de France Jeune Tir à 18m 2027",
       "organizer": "Comité Départemental du Finistère / FFTA",
@@ -1042,14 +1118,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30503/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "30724",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:28:00.923923+00:00",
+      "checked_at_utc": "2026-12-17T21:00:16.034270+00:00",
       "year": "2027",
       "name": "Championnat de France Adulte Tir à 18m 2027",
       "organizer": "Cie d'Arc d'Yzeure / FFTA",
@@ -1060,14 +1136,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30724/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "30401",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:28:03.420506+00:00",
+      "checked_at_utc": "2026-12-17T21:00:17.255771+00:00",
       "year": "2027",
       "name": "Challenge Néo-licenciés 2 2027",
       "organizer": "FFTA",
@@ -1078,14 +1154,14 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30401/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     },
     {
       "to_id": "31158",
       "country": "FRA",
       "entries_status": "error",
-      "checked_at_utc": "2026-12-17T03:28:04.820710+00:00",
+      "checked_at_utc": "2026-12-17T21:00:18.530609+00:00",
       "year": "2027",
       "name": "St'Av Archery Cup Compétition sélective avec poules et phases finales",
       "organizer": "Club des archers de Saint-Avertin Sports",
@@ -1096,7 +1172,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31158/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "<urlopen error timed out>",
+      "error": "HTTP Error 404: Not Found",
       "stale": true
     }
   ]
