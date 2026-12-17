@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T03:28:06.189095+00:00",
+  "generated_at_utc": "2026-12-17T16:50:51.354969+00:00",
   "country": "FRA",
   "years": [
     2026,
@@ -8,140 +8,12 @@
   "count": 60,
   "errors": [
     {
-      "to_id": "31110",
-      "message": "HTTP Error 404: Not Found"
+      "year": 2026,
+      "message": "<urlopen error timed out>"
     },
     {
-      "to_id": "31392",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31421",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31837",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31371",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31250",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31700",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31651",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31699",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "29804",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31652",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31301",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31338",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31422",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31511",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31767",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31782",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31326",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31325",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31455",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31491",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31672",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31800",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31813",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31423",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31324",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31802",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31724",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31792",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31521",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "30503",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "30724",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "30401",
-      "message": "HTTP Error 404: Not Found"
-    },
-    {
-      "to_id": "31158",
-      "message": "HTTP Error 404: Not Found"
+      "year": 2027,
+      "message": "<urlopen error timed out>"
     }
   ],
   "coverage_status": "partial",
@@ -150,7 +22,7 @@
     {
       "to_id": "30400",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:29.322891+00:00",
       "year": "2026",
       "name": "Challenge Néo-licenciés 1 2027",
@@ -161,12 +33,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/30400/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/30400/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31369",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:32.621498+00:00",
       "year": "2026",
       "name": "Rennes - Tir à 18 m",
@@ -177,12 +51,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31369/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31369/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31278",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:35.180628+00:00",
       "year": "2026",
       "name": "SUD OUEST OPEN 2026",
@@ -193,12 +69,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31278/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31278/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "30879",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:36.966642+00:00",
       "year": "2026",
       "name": "Salle d'ESBLY 2026",
@@ -209,7 +87,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/30879/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/30879/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31110",
@@ -226,7 +106,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31110/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -244,13 +124,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31392/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31415",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:41.099368+00:00",
       "year": "2026",
       "name": "SUD-OUEST OPEN AUCH",
@@ -261,7 +141,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31415/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31415/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31421",
@@ -278,13 +160,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31421/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31681",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:43.878276+00:00",
       "year": "2026",
       "name": "TOURNOI AUSCITAIN 2026 PLUS OPEN",
@@ -295,12 +177,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31681/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31681/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31753",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:46.179191+00:00",
       "year": "2026",
       "name": "Compétition 2x18m de l'Arc Club Saint-Lois",
@@ -311,7 +195,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2026/31753/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31753/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31837",
@@ -328,7 +214,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31837/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -346,7 +232,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2026/31371/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -364,7 +250,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31250/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -382,13 +268,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31700/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "30878",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:54.486546+00:00",
       "year": "2027",
       "name": "Tir à 18m - Valide + Para - Janvier",
@@ -399,12 +285,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30878/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30878/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31653",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:56.610148+00:00",
       "year": "2027",
       "name": "Tir à 18 m - Sélectif pour les championnats de France",
@@ -415,12 +303,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31653/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31653/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31332",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:26:58.590579+00:00",
       "year": "2027",
       "name": "Toulouse TAC rencontre jeunes 9 janvier 2027",
@@ -431,7 +321,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31332/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31332/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31651",
@@ -448,7 +340,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31651/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -466,7 +358,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31699/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -484,13 +376,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/29804/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31237",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:04.244852+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
@@ -501,12 +393,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31237/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31237/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31399",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:05.922193+00:00",
       "year": "2027",
       "name": "18m Toulouse TAC janvier 2027",
@@ -517,12 +411,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31399/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31399/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31531",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:07.976461+00:00",
       "year": "2027",
       "name": "2X18M SAINT MARTIN ARCHERS CLUB",
@@ -533,7 +429,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31531/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31531/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31652",
@@ -550,13 +448,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31652/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31821",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:11.582973+00:00",
       "year": "2027",
       "name": "Rencontre DEBUTANTS SALLE 2027",
@@ -567,12 +465,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31821/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31821/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "30840",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:12.779391+00:00",
       "year": "2027",
       "name": "CONCOURS SELECTIF 2X18M - CHAMPIONNAT DU VAR",
@@ -583,12 +483,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30840/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30840/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31020",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:14.527003+00:00",
       "year": "2027",
       "name": "Tir en salle 2027 - Villers-Bretonneux",
@@ -599,12 +501,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31020/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31020/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31145",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:16.514550+00:00",
       "year": "2027",
       "name": "Concours salle 2x18m - Arc En Ciel Saint Priest",
@@ -615,7 +519,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31145/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31145/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31301",
@@ -632,7 +538,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31301/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -650,13 +556,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31338/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31381",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:20.901645+00:00",
       "year": "2027",
       "name": "MIRAMAS CRAU",
@@ -667,7 +573,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31381/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31381/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31422",
@@ -684,13 +592,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31422/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31508",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:23.732655+00:00",
       "year": "2027",
       "name": "CD salle 2026",
@@ -701,7 +609,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31508/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31508/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31511",
@@ -718,7 +628,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31511/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -736,7 +646,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31767/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -754,13 +664,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31782/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31806",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:29.854039+00:00",
       "year": "2027",
       "name": "TOURNOI DU LEMAN - SALLE 2027",
@@ -771,7 +681,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31806/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31806/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31326",
@@ -788,13 +700,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31326/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31307",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:33.698128+00:00",
       "year": "2027",
       "name": "Tir à 18 m sélectif",
@@ -805,7 +717,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31307/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31307/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31325",
@@ -822,7 +736,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31325/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -840,13 +754,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31455/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31489",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:38.596682+00:00",
       "year": "2027",
       "name": "CONCOURS FRANÇOIS BRAUN",
@@ -857,7 +771,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31489/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31489/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31491",
@@ -874,7 +790,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31491/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -892,13 +808,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31672/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31770",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:43.259977+00:00",
       "year": "2027",
       "name": "Final Approach et 2x18 Janvier 2027",
@@ -909,7 +825,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31770/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31770/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31800",
@@ -926,7 +844,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31800/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -944,7 +862,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31813/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -962,7 +880,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31423/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -980,7 +898,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31324/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -998,13 +916,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31802/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "31552",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:50.492640+00:00",
       "year": "2027",
       "name": "Championnat Départemental Salle Jeunes 2027",
@@ -1015,12 +933,14 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31552/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31552/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31238",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:51.710973+00:00",
       "year": "2027",
       "name": "COMPETTTION SALLE 2x18m LES ARCHERS DE PEROLS",
@@ -1031,7 +951,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/31238/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/31238/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "31724",
@@ -1048,7 +970,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31724/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -1066,7 +988,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31792/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -1084,13 +1006,13 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31521/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
       "to_id": "30610",
       "country": "FRA",
-      "entries_status": "not_published",
+      "entries_status": "error",
       "checked_at_utc": "2026-12-17T03:27:57.522840+00:00",
       "year": "2027",
       "name": "VEGAS LE SAUNIER 2027",
@@ -1101,7 +1023,9 @@
       "ena_url": "https://www.ianseo.net/TourData/2027/30610/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2027/30610/IC.php",
       "entries_count": 0,
-      "entries": []
+      "entries": [],
+      "stale": true,
+      "error": "<urlopen error timed out>"
     },
     {
       "to_id": "30503",
@@ -1118,7 +1042,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30503/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -1136,7 +1060,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30724/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -1154,7 +1078,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/30401/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     },
     {
@@ -1172,7 +1096,7 @@
       "ic_url": "https://www.ianseo.net/TourData/2027/31158/IC.php",
       "entries_count": 0,
       "entries": [],
-      "error": "HTTP Error 404: Not Found",
+      "error": "<urlopen error timed out>",
       "stale": true
     }
   ]
