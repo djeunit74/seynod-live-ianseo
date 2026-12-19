@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T01:02:12.605496+00:00",
+  "generated_at_utc": "2026-12-19T12:59:28.403465+00:00",
   "today": "2026-12-19",
   "country": "FRA",
   "keywords": [
@@ -7,8 +7,13 @@
     "0174246"
   ],
   "found": false,
-  "message": "Aucune competition future avec inscrits du club recherche trouvee pour le moment.",
   "checked_candidates": 61,
-  "errors": [],
-  "coverage_status": "published_entries_only"
+  "errors": [
+    {
+      "to_id": "30879",
+      "message": "Liste d'inscrits vide ; dernière liste conservée"
+    }
+  ],
+  "coverage_status": "partial",
+  "message": "Recherche incomplète : certaines données IANSEO sont indisponibles. Impossible de conclure à une absence d'inscription."
 }
