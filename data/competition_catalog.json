@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-19T12:59:28.403465+00:00",
+  "generated_at_utc": "2026-12-19T17:31:04.218092+00:00",
   "country": "FRA",
   "years": [
     2026,
     2027
   ],
   "today": "2026-12-19",
-  "count": 61,
+  "count": 64,
   "errors": [
     {
       "to_id": "30879",
@@ -31,7 +31,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:34.355747+00:00"
+      "checked_at_utc": "2026-12-19T17:29:47.729877+00:00"
     },
     {
       "to_id": "30879",
@@ -2615,7 +2615,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:39.353236+00:00"
+      "checked_at_utc": "2026-12-19T17:29:50.660418+00:00"
     },
     {
       "to_id": "31392",
@@ -2628,11 +2628,11 @@
       "details_url": "https://www.ianseo.net/Details.php?toId=31392",
       "ena_url": "https://www.ianseo.net/TourData/2026/31392/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31392/IC.php",
-      "ic_published": false,
+      "ic_published": true,
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:41.758021+00:00"
+      "checked_at_utc": "2026-12-19T17:29:51.877469+00:00"
     },
     {
       "to_id": "31415",
@@ -2649,7 +2649,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:43.456323+00:00"
+      "checked_at_utc": "2026-12-19T17:29:53.474928+00:00"
     },
     {
       "to_id": "31421",
@@ -2666,7 +2666,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:45.349227+00:00"
+      "checked_at_utc": "2026-12-19T17:29:54.379261+00:00"
+    },
+    {
+      "to_id": "31518",
+      "country": "FRA",
+      "year": "2026",
+      "name": "SALLE CENT'ARCS SAINT POURCINOIS 2026",
+      "organizer": "LES CENT'ARCS SAINT POURCINOIS",
+      "date_text": "19-20 Dec",
+      "end_date": "2026-12-20",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31518",
+      "ena_url": "https://www.ianseo.net/TourData/2026/31518/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2026/31518/IC.php",
+      "ic_published": true,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-19T17:29:55.746615+00:00"
     },
     {
       "to_id": "31681",
@@ -2683,7 +2700,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:47.340129+00:00"
+      "checked_at_utc": "2026-12-19T17:29:57.671972+00:00"
     },
     {
       "to_id": "31753",
@@ -2700,7 +2717,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:49.547449+00:00"
+      "checked_at_utc": "2026-12-19T17:29:59.282849+00:00"
     },
     {
       "to_id": "31837",
@@ -2713,11 +2730,11 @@
       "details_url": "https://www.ianseo.net/Details.php?toId=31837",
       "ena_url": "https://www.ianseo.net/TourData/2026/31837/ENA.php",
       "ic_url": "https://www.ianseo.net/TourData/2026/31837/IC.php",
-      "ic_published": false,
+      "ic_published": true,
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:51.321630+00:00"
+      "checked_at_utc": "2026-12-19T17:30:01.208048+00:00"
     },
     {
       "to_id": "31371",
@@ -2734,7 +2751,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:53.242747+00:00"
+      "checked_at_utc": "2026-12-19T17:30:02.097440+00:00"
     },
     {
       "to_id": "31250",
@@ -2751,7 +2768,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:56.309412+00:00"
+      "checked_at_utc": "2026-12-19T17:30:03.989335+00:00"
     },
     {
       "to_id": "31700",
@@ -2768,7 +2785,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:57.867783+00:00"
+      "checked_at_utc": "2026-12-19T17:30:04.907440+00:00"
     },
     {
       "to_id": "30878",
@@ -2785,7 +2802,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:57:59.778461+00:00"
+      "checked_at_utc": "2026-12-19T17:30:06.298095+00:00"
     },
     {
       "to_id": "31653",
@@ -2802,7 +2819,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:01.535196+00:00"
+      "checked_at_utc": "2026-12-19T17:30:07.572426+00:00"
     },
     {
       "to_id": "31332",
@@ -2819,7 +2836,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:03.483948+00:00"
+      "checked_at_utc": "2026-12-19T17:30:08.816902+00:00"
     },
     {
       "to_id": "31651",
@@ -2836,7 +2853,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:05.265242+00:00"
+      "checked_at_utc": "2026-12-19T17:30:09.810458+00:00"
     },
     {
       "to_id": "31699",
@@ -2853,7 +2870,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:07.101944+00:00"
+      "checked_at_utc": "2026-12-19T17:30:10.994662+00:00"
     },
     {
       "to_id": "29804",
@@ -2870,7 +2887,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:08.566965+00:00"
+      "checked_at_utc": "2026-12-19T17:30:12.038879+00:00"
     },
     {
       "to_id": "30840",
@@ -2887,7 +2904,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:10.508663+00:00"
+      "checked_at_utc": "2026-12-19T17:30:13.083053+00:00"
     },
     {
       "to_id": "31020",
@@ -2904,7 +2921,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:13.071258+00:00"
+      "checked_at_utc": "2026-12-19T17:30:14.197717+00:00"
     },
     {
       "to_id": "31145",
@@ -2921,7 +2938,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:14.683479+00:00"
+      "checked_at_utc": "2026-12-19T17:30:15.517875+00:00"
     },
     {
       "to_id": "31237",
@@ -2938,7 +2955,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:16.622933+00:00"
+      "checked_at_utc": "2026-12-19T17:30:16.745352+00:00"
     },
     {
       "to_id": "31301",
@@ -2955,7 +2972,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:17.931342+00:00"
+      "checked_at_utc": "2026-12-19T17:30:18.451121+00:00"
     },
     {
       "to_id": "31338",
@@ -2972,7 +2989,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:19.518547+00:00"
+      "checked_at_utc": "2026-12-19T17:30:19.362044+00:00"
     },
     {
       "to_id": "31381",
@@ -2989,7 +3006,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:22.205232+00:00"
+      "checked_at_utc": "2026-12-19T17:30:20.827081+00:00"
     },
     {
       "to_id": "31399",
@@ -3006,7 +3023,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:24.185690+00:00"
+      "checked_at_utc": "2026-12-19T17:30:21.902135+00:00"
     },
     {
       "to_id": "31422",
@@ -3023,7 +3040,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:25.706565+00:00"
+      "checked_at_utc": "2026-12-19T17:30:22.886583+00:00"
     },
     {
       "to_id": "31508",
@@ -3040,7 +3057,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:28.207024+00:00"
+      "checked_at_utc": "2026-12-19T17:30:23.935223+00:00"
     },
     {
       "to_id": "31511",
@@ -3057,7 +3074,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:29.497156+00:00"
+      "checked_at_utc": "2026-12-19T17:30:24.874926+00:00"
     },
     {
       "to_id": "31531",
@@ -3074,7 +3091,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:31.843870+00:00"
+      "checked_at_utc": "2026-12-19T17:30:25.933797+00:00"
     },
     {
       "to_id": "31652",
@@ -3091,7 +3108,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:33.673999+00:00"
+      "checked_at_utc": "2026-12-19T17:30:26.941478+00:00"
     },
     {
       "to_id": "31767",
@@ -3108,7 +3125,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:36.548564+00:00"
+      "checked_at_utc": "2026-12-19T17:30:27.929827+00:00"
     },
     {
       "to_id": "31782",
@@ -3125,7 +3142,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:38.610274+00:00"
+      "checked_at_utc": "2026-12-19T17:30:28.817974+00:00"
     },
     {
       "to_id": "31806",
@@ -3142,7 +3159,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:40.454718+00:00"
+      "checked_at_utc": "2026-12-19T17:30:30.031939+00:00"
     },
     {
       "to_id": "31821",
@@ -3159,7 +3176,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:42.298495+00:00"
+      "checked_at_utc": "2026-12-19T17:30:31.106663+00:00"
     },
     {
       "to_id": "31862",
@@ -3176,7 +3193,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:44.773415+00:00"
+      "checked_at_utc": "2026-12-19T17:30:32.407409+00:00"
+    },
+    {
+      "to_id": "31905",
+      "country": "FRA",
+      "year": "2027",
+      "name": "TIR A 18 M",
+      "organizer": "ASAL",
+      "date_text": "9-10 Jan",
+      "end_date": "2027-01-10",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31905",
+      "ena_url": "https://www.ianseo.net/TourData/2027/31905/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/31905/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-19T17:30:33.662543+00:00"
     },
     {
       "to_id": "31326",
@@ -3193,7 +3227,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:46.068967+00:00"
+      "checked_at_utc": "2026-12-19T17:30:34.625966+00:00"
     },
     {
       "to_id": "31896",
@@ -3210,7 +3244,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:48.432169+00:00"
+      "checked_at_utc": "2026-12-19T17:30:35.696396+00:00"
     },
     {
       "to_id": "31307",
@@ -3227,7 +3261,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:50.316195+00:00"
+      "checked_at_utc": "2026-12-19T17:30:36.795150+00:00"
     },
     {
       "to_id": "31325",
@@ -3244,7 +3278,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:51.864570+00:00"
+      "checked_at_utc": "2026-12-19T17:30:37.840521+00:00"
     },
     {
       "to_id": "31455",
@@ -3261,7 +3295,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:53.538070+00:00"
+      "checked_at_utc": "2026-12-19T17:30:38.759531+00:00"
     },
     {
       "to_id": "31489",
@@ -3278,7 +3312,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:55.805778+00:00"
+      "checked_at_utc": "2026-12-19T17:30:40.211550+00:00"
     },
     {
       "to_id": "31491",
@@ -3295,7 +3329,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:57.107349+00:00"
+      "checked_at_utc": "2026-12-19T17:30:41.101145+00:00"
     },
     {
       "to_id": "31672",
@@ -3312,7 +3346,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:58:58.654301+00:00"
+      "checked_at_utc": "2026-12-19T17:30:42.068451+00:00"
     },
     {
       "to_id": "31770",
@@ -3329,7 +3363,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:00.495794+00:00"
+      "checked_at_utc": "2026-12-19T17:30:43.083705+00:00"
     },
     {
       "to_id": "31800",
@@ -3346,7 +3380,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:02.232224+00:00"
+      "checked_at_utc": "2026-12-19T17:30:43.982934+00:00"
     },
     {
       "to_id": "31813",
@@ -3363,7 +3397,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:03.682979+00:00"
+      "checked_at_utc": "2026-12-19T17:30:44.976650+00:00"
     },
     {
       "to_id": "31423",
@@ -3380,7 +3414,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:05.495189+00:00"
+      "checked_at_utc": "2026-12-19T17:30:45.924469+00:00"
     },
     {
       "to_id": "31324",
@@ -3397,7 +3431,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:07.033674+00:00"
+      "checked_at_utc": "2026-12-19T17:30:47.135636+00:00"
     },
     {
       "to_id": "31802",
@@ -3414,7 +3448,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:08.517652+00:00"
+      "checked_at_utc": "2026-12-19T17:30:48.667064+00:00"
     },
     {
       "to_id": "31885",
@@ -3431,7 +3465,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:10.099825+00:00"
+      "checked_at_utc": "2026-12-19T17:30:50.542872+00:00"
     },
     {
       "to_id": "31552",
@@ -3448,7 +3482,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:12.309625+00:00"
+      "checked_at_utc": "2026-12-19T17:30:51.655944+00:00"
     },
     {
       "to_id": "31238",
@@ -3465,7 +3499,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:13.779882+00:00"
+      "checked_at_utc": "2026-12-19T17:30:53.200563+00:00"
     },
     {
       "to_id": "31724",
@@ -3482,7 +3516,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:16.104490+00:00"
+      "checked_at_utc": "2026-12-19T17:30:54.522018+00:00"
     },
     {
       "to_id": "31792",
@@ -3499,7 +3533,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:17.755915+00:00"
+      "checked_at_utc": "2026-12-19T17:30:55.966349+00:00"
+    },
+    {
+      "to_id": "31903",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat Départemental Haute-Savoie 2 x 18 mètres",
+      "organizer": "LES ARCHERS DU FAUCIGNY",
+      "date_text": "30-31 Jan",
+      "end_date": "2027-01-31",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31903",
+      "ena_url": "https://www.ianseo.net/TourData/2027/31903/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/31903/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-19T17:30:57.132651+00:00"
     },
     {
       "to_id": "31521",
@@ -3516,7 +3567,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:19.426822+00:00"
+      "checked_at_utc": "2026-12-19T17:30:58.027838+00:00"
     },
     {
       "to_id": "30610",
@@ -3533,7 +3584,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:21.743386+00:00"
+      "checked_at_utc": "2026-12-19T17:30:59.156714+00:00"
     },
     {
       "to_id": "30503",
@@ -3550,7 +3601,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:23.643456+00:00"
+      "checked_at_utc": "2026-12-19T17:31:00.191148+00:00"
     },
     {
       "to_id": "30724",
@@ -3567,7 +3618,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:24.991086+00:00"
+      "checked_at_utc": "2026-12-19T17:31:01.544348+00:00"
     },
     {
       "to_id": "30401",
@@ -3584,7 +3635,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:26.488929+00:00"
+      "checked_at_utc": "2026-12-19T17:31:03.104970+00:00"
     },
     {
       "to_id": "31158",
@@ -3601,7 +3652,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-19T12:59:28.403415+00:00"
+      "checked_at_utc": "2026-12-19T17:31:04.218012+00:00"
     }
   ]
 }
