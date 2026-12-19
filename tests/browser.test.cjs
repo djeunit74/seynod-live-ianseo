@@ -4,7 +4,7 @@ const root=process.cwd();
 const fixture={country:'FRA',generated_at_utc:new Date().toISOString(),tournaments:[{to_id:'99999',name:'Concours salle test',date_text:'4 Oct 2026',end_date:'2026-10-04',details_url:'https://www.ianseo.net/Details.php?toId=99999',ena_url:'https://www.ianseo.net/TourData/2026/99999/ENA.php',ic_url:'https://www.ianseo.net/TourData/2026/99999/IC.php',entries:[{name:'MARTIN Élodie',club:'0335067 - RENNES',category:'U21',target:'2B',depart:'Départ 1 - 09:00'},{name:'DUPONT Paul',club:'0174246 - SEYNOD',category:'U18',target:'1A'}]}]};
 const live='<html><div class="results-header-center"><div>Tir en salle</div><div>Annecy</div></div><table><thead><tr><th colspan="12">Arc Classique [Après 60 flèches]</th></tr></thead><tbody><tr><td>1</td><td>MARTIN Élodie</td><td>0335067 - RENNES</td><td>250/1</td><td>260/1</td><td>510</td><td>12</td><td>3</td></tr></tbody></table></html>';
 (async()=>{
- const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+ const browser=await chromium.launch({headless:true,args:['--no-sandbox'],...(process.env.ARCLIVE_CHROMIUM?{executablePath:process.env.ARCLIVE_CHROMIUM}:{})});
  const context=await browser.newContext();const errors=[];
  await context.route('**/*',async route=>{
   const url=new URL(route.request().url());
@@ -34,6 +34,8 @@ const live='<html><div class="results-header-center"><div>Tir en salle</div><div
  assert.match(await page.textContent('#finishedRows'),/510/);
  assert.match(await page.textContent('#freshnessInfo'),/HTML IANSEO/);
  // Direct parser checks use actual DOMParser in Chromium.
+ assert.equal(await page.evaluate(()=>entryHoraire({depart:'DIMANCHE 12H'})),'12h00');
+ assert.equal(await page.evaluate(()=>buildDisplayDepartureGroups([{depart:'SAMEDI 12H'},{depart:'DIMANCHE 12H'}]).length),2);
  assert.equal(await page.evaluate(html=>parseHtmlEntries(html)[0].club,'<table><tr><td colspan="4">0174246 - SEYNOD</td></tr><tr><td>DUPONT Paul</td><td>1A</td><td>U18</td><td>Départ 2 - 14h00</td></tr></table>'),'0174246 - SEYNOD');
  if(process.env.ARCLIVE_SCREENSHOT) await page.screenshot({path:process.env.ARCLIVE_SCREENSHOT,fullPage:true});
  const spectator=await context.newPage();spectator.on('pageerror',e=>errors.push(e.message));

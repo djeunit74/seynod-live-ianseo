@@ -43,17 +43,38 @@ class Rows(HTMLParser):
             self.cells = self.cell = None
 
 
+ALIASES = {
+    "name": ("athlete", "archer", "name", "nom", "nomprenom", "athletename"),
+    "club": ("country", "nation", "club", "societe", "pays", "clubname"),
+    "target": ("target", "cible", "targetno"),
+    "category": ("class", "category", "categorie", "division", "cat"),
+    "depart": ("session", "depart", "start", "departure"),
+    "time": ("time", "heure", "horaire", "starttime"),
+}
+
+
+def detect_columns(cells):
+    return {field: i for i, c in enumerate(cells) for field, labels in ALIASES.items() if normalized(c) in labels}
+
+
+def has_entry_table(page):
+    parser = Rows()
+    parser.feed(page)
+    return any("name" in detect_columns(row) for row in parser.rows)
+
+
+def departure_time(value):
+    """Recognize 12H, 8H30, 09:00, without guessing an unpublished time."""
+    match = re.search(r"\b([01]?\d|2[0-3])(?:\s*[hH](?:([0-5]\d))?|:([0-5]\d))\b", value or "")
+    if not match:
+        return ""
+    return f"{int(match.group(1)):02d}h{int(match.group(2) or match.group(3) or 0):02d}"
+
+
 def extract_entries(page, keywords=()):
     parser = Rows()
     parser.feed(page)
     entries, columns, current_club = [], {}, ""
-    aliases = {
-        "name": ("athlete", "archer", "name", "nom"),
-        "club": ("country", "nation", "club", "societe", "pays"),
-        "target": ("target", "cible"),
-        "category": ("class", "category", "categorie", "division"),
-        "depart": ("session", "depart", "start", "departure"),
-    }
     for cells in parser.rows:
         if not cells:
             continue
@@ -62,11 +83,12 @@ def extract_entries(page, keywords=()):
             current_club = nonempty[0]
             columns = {}
             continue
-        detected = {field: i for i, c in enumerate(cells) for field, labels in aliases.items() if normalized(c) in labels}
+        detected = detect_columns(cells)
         if "name" in detected:
             columns = detected
+            if "club" in columns:
+                current_club = ""
             continue
-        # Grouped ENA: name, target, category, session. Flat ENA includes club.
         layout = columns or ({"name": 0, "target": 1, "category": 2, "depart": 3} if current_club else {"name": 0, "target": 1, "club": 2, "category": 3, "depart": 4})
         def value(field):
             i = layout.get(field)
@@ -75,6 +97,7 @@ def extract_entries(page, keywords=()):
         if len(cells) < 3 or not name or not club or re.match(r"^[-\d\s]+$", name) or not club_matches(club, keywords):
             continue
         depart = value("depart")
-        time = re.search(r"\b\d{1,2}[h:]\d{2}\b", depart)
-        entries.append({"name": name, "club": club, "target": value("target"), "category": value("category"), "session": value("category"), "depart": depart, "time": time.group() if time else ""})
-    return list({(e["name"], e["club"], e["depart"], e["target"]): e for e in entries}.values())
+        entries.append({"name": name, "club": club, "target": value("target"), "category": value("category"), "session": value("category"), "depart": depart, "time": departure_time(value("time")) or departure_time(depart)})
+    # Exact duplicate rows only; a second category, target or departure can
+    # represent a real second registration by the same person.
+    return list({tuple(e.values()): e for e in entries}.values())

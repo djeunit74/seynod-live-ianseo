@@ -10,7 +10,13 @@ inscriptions publiées, résultats et suivi des changements de scores.
 - Sélection précise d'un nom et club depuis une compétition publiée.
 - Plusieurs clubs suivis, résolution des noms connus vers leurs codes.
 - Catalogue des compétitions du jour et à venir avec indication de couverture
-  et erreurs de lecture, limité au pays choisi.
+  et erreurs de lecture, limité au pays choisi. Une seule collecte produit
+  le catalogue et la prochaine compétition ; les deux fichiers sont publiés
+  ensemble. Les listes non publiées sont distinguées des erreurs, les
+  dernières inscriptions valides sont conservées et signalées en cas de panne.
+  Les recherches partielles ne peuvent pas déclencher un changement automatique
+  de source live ; les horaires publiés comme « DIMANCHE 12H » sont affichés
+  séparément des départs numérotés sans en déduire une fin de tir.
 - Lecture HTML, protection contre le changement involontaire de concours,
   conservation de la dernière lecture valide par source.
 - Différenciation 60 flèches en salle / 72 en TAE standard, sans déduire une

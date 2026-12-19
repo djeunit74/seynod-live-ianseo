@@ -69,7 +69,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/next_competition.json data/competition_sources.json data/live.json
+          python scripts/skip_unchanged_data.py
+          git add data/competition_catalog.json data/next_competition.json data/competition_sources.json data/live.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
