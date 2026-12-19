@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from typing import Dict, List, Any
 
 from build_live_data import build_payload
-from find_next_competition import find_next_competition
+from build_competition_catalog import refresh_discovery
 
 
 def parse_keywords(raw: str) -> List[str]:
@@ -28,6 +28,7 @@ def main() -> int:
     parser.add_argument("--country", default="FRA")
     parser.add_argument("--today", default="")
     parser.add_argument("--next-output", default="data/next_competition.json")
+    parser.add_argument("--catalog-output", default="data/competition_catalog.json")
     parser.add_argument("--live-output", default="data/live.json")
     parser.add_argument("--sources-output", default="data/competition_sources.json")
     args = parser.parse_args()
@@ -35,21 +36,18 @@ def main() -> int:
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(ZoneInfo("Europe/Paris")).date()
     keywords = parse_keywords(args.keywords)
 
-    result = find_next_competition(today=today, keywords=keywords, country=args.country)
-    next_payload = {
-        "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "today": today.isoformat(),
-        "country": args.country,
-        "keywords": keywords,
-        **result,
-    }
-    write_json(args.next_output, next_payload)
+    _, next_payload = refresh_discovery(args.country, [today.year, today.year + 1], today, keywords, args.catalog_output, args.next_output)
 
     output = {
         "found": bool(next_payload.get("found")),
         "source_switched": False,
         "ic_url": None,
     }
+
+    if next_payload.get("coverage_status") == "partial":
+        output["status"] = "partial_coverage_source_unchanged"
+        print(json.dumps(output, ensure_ascii=False))
+        return 0
 
     if not next_payload.get("found"):
         output["status"] = "not_found"
@@ -60,7 +58,7 @@ def main() -> int:
     ic_url = str(next_comp.get("ic_url") or "").strip()
     output["ic_url"] = ic_url or None
 
-    if not ic_url:
+    if next_comp.get("stale") or not ic_url:
         output["status"] = "found_without_ic"
         print(json.dumps(output, ensure_ascii=False))
         return 0
@@ -75,9 +73,12 @@ def main() -> int:
         },
         "urls": [ic_url],
     }
-    write_json(args.sources_output, sources_payload)
-
     live_payload = build_payload([ic_url], keywords)
+    if live_payload.get("errors") or not live_payload.get("competitions"):
+        output["status"] = "live_unavailable_source_unchanged"
+        print(json.dumps(output, ensure_ascii=False))
+        return 0
+    write_json(args.sources_output, sources_payload)
     write_json(args.live_output, live_payload)
 
     output["source_switched"] = True

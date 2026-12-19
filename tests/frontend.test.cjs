@@ -25,6 +25,14 @@ assert.equal(run("isFinished({progress:'Après 48 flèches',detail:'70m-1: 280, 
 assert.equal(run("getScore({score:0,scoreLabel:'après 36 flèches'})"),0);
 run("state.catalogTournaments=[{name:'Today',entries:[{name:'MARTIN Élodie',club:'0335067 - RENNES'}]}]");
 assert.equal(run("catalogArcherSearch('elodie martin').length"),1);
+assert.equal(run("entryHoraire({depart:'DIMANCHE 12H'})"),'12h00');
+assert.equal(run("entryHoraire({depart:'SAMEDI 8H30'})"),'08h30');
+assert.equal(run("entryHoraire({depart:'Départ 3'})"),'Horaire non publié');
+assert.equal(run("entryDisplayDepartCode({depart:'DIMANCHE 12H'})"),'DIMANCHE 12h00');
+assert.equal(run("entryDepartCode({depart:'DIMANCHE 12H'})"),'');
+assert.equal(run("buildDisplayDepartureGroups([{depart:'SAMEDI 12H'},{depart:'DIMANCHE 12H'},{depart:'Dimanche 12h00'}]).length"),2);
+assert.match(run("catalogCoverageText({country:'FRA',coverage_status:'partial',errors:[{year:2026}]},[{entries_status:'published',stale:true,entries:[{}]},{entries_status:'not_published'},{entries_status:'error'}])"),/Couverture partielle.*1 listes non publiées.*1 lectures en erreur.*1 calendrier.*1 liste\(s\) conservée/);
+
 run("state.volley={};state.selectedCompetition='all'");
 run("syncVolley({competitions:[{id:'1',name:'T',archers:[{name:'Paul',club:'0335067',category:'Salle',score:200,arrows:24}]}]})");
 run("syncVolley({competitions:[{id:'1',name:'T',archers:[{name:'Paul',club:'0335067',category:'Salle',score:220,arrows:30}]}]})");

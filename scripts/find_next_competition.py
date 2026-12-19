@@ -5,9 +5,12 @@ import html
 import json
 import re
 import urllib.request
+import urllib.error
+import time
+from pathlib import Path
 from zoneinfo import ZoneInfo
-from ianseo_entries import extract_entries
-from typing import Dict, List, Optional, Tuple
+from ianseo_entries import extract_entries, club_matches
+from typing import Dict, List, Optional
 
 
 MONTHS = {
@@ -26,7 +29,7 @@ MONTHS = {
 }
 
 
-def fetch_text(url: str, timeout: int = 40) -> str:
+def fetch_text(url: str, timeout: int = 20) -> str:
     req = urllib.request.Request(
         url,
         headers={
@@ -34,8 +37,16 @@ def fetch_text(url: str, timeout: int = 40) -> str:
             "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except (urllib.error.URLError, OSError) as exc:
+            # Retry a transient transport/server failure once, never a 404 or
+            # a rate limit (the scheduled refresh is itself the next attempt).
+            if attempt or (isinstance(exc, urllib.error.HTTPError) and exc.code not in {408, 500, 502, 503, 504}):
+                raise
+            time.sleep(2)
 
 
 def clean_text(value: str) -> str:
@@ -104,89 +115,83 @@ def list_tournaments(year: int, country: str) -> List[Dict[str, str]]:
             "details_url": f"https://www.ianseo.net/Details.php?toId={to_id}",
         }
 
-    return sorted(tournaments.values(), key=lambda x: x["end_date"])
+    if not rows and not re.search(r"TourList\.php|column7", page, re.I):
+        raise ValueError("Page IANSEO de calendrier non reconnue")
+    if rows and not tournaments:
+        raise ValueError("Dates du calendrier IANSEO non reconnues")
+    return sorted(tournaments.values(), key=lambda x: (x["end_date"], x["to_id"]))
+
+
+def _extract_tour_url(details_html: str, to_id: str, filename: str) -> Optional[str]:
+    path = r"(/TourData/\d+/" + re.escape(to_id) + "/" + filename + r"\.php)"
+    match = re.search(r"""href\s*=\s*["'](?:https://www\.ianseo\.net)?""" + path + r"""["']""", details_html, flags=re.IGNORECASE)
+    return "https://www.ianseo.net" + match.group(1) if match else None
 
 
 def extract_ena_url(details_html: str, to_id: str) -> Optional[str]:
-    m = re.search(r'href="(/TourData/\d+/' + re.escape(to_id) + r'/ENA\.php)"', details_html, flags=re.IGNORECASE)
-    if not m:
-        return None
-    return "https://www.ianseo.net" + m.group(1)
+    return _extract_tour_url(details_html, to_id, "ENA")
 
 
 def extract_ic_url(details_html: str, to_id: str) -> Optional[str]:
-    m = re.search(r'href="(/TourData/\d+/' + re.escape(to_id) + r'/IC(?:CM)?\.php)"', details_html, flags=re.IGNORECASE)
-    if not m:
-        return None
-    return "https://www.ianseo.net" + m.group(1)
-
-
-def _is_club_header(text: str) -> bool:
-    t = (text or "").strip()
-    if not t:
-        return False
-    return bool(re.match(r"^\d{6,8}\s*-\s*.+$", t))
+    return _extract_tour_url(details_html, to_id, "IC(?:CM)?")
 
 
 def extract_club_entries(ena_html: str, keywords: List[str]) -> List[Dict[str, str]]:
     return extract_entries(ena_html, keywords)
 
 
-def find_next_competition(today: dt.date, keywords: List[str], country: str) -> Dict[str, object]:
-    candidate_years = [today.year, today.year + 1]
-    candidates: List[Tuple[dt.date, Dict[str, str]]] = []
-
-    errors = []
-    for year in candidate_years:
-        try:
-            tournaments = list_tournaments(year, country)
-        except Exception as exc:
-            errors.append({"year": year, "message": str(exc)})
-            continue
-        for tournament in tournaments:
-            end_date = dt.date.fromisoformat(tournament["end_date"])
-            if end_date >= today:
-                candidates.append((end_date, tournament))
-
-    candidates.sort(key=lambda x: x[0])
-
-    checked = 0
-    for _, tournament in candidates:
-        checked += 1
-        try:
-            details_html = fetch_text(tournament["details_url"])
-            ena_url = extract_ena_url(details_html, tournament["to_id"])
-            if not ena_url:
-                continue
-
-            ena_html = fetch_text(ena_url)
-            entries = extract_club_entries(ena_html, keywords)
-            if not entries:
-                continue
-
-            ic_url = extract_ic_url(details_html, tournament["to_id"])
-            return {
+def next_from_catalog(catalog, today, keywords):
+    """Derive discovery from exactly the catalog published to the UI."""
+    candidates = sorted(
+        (t for t in catalog.get("tournaments", []) if t.get("end_date", "") >= today.isoformat()),
+        key=lambda t: (t["end_date"], str(t["to_id"])),
+    )
+    errors = catalog.get("errors", [])
+    partial = catalog.get("coverage_status") == "partial" or bool(errors)
+    result = {
+        "found": False,
+        "checked_candidates": len(candidates),
+        "errors": errors,
+        "coverage_status": "partial" if partial else "published_entries_only",
+    }
+    for t in candidates:
+        entries = [e for e in t.get("entries", []) if club_matches(e.get("club", ""), keywords)]
+        if entries:
+            result.update({
                 "found": True,
-                "checked_candidates": checked,
-                "errors": errors,
                 "next_competition": {
-                    **tournament,
-                    "ena_url": ena_url,
-                    "ic_url": ic_url,
+                    **{k: v for k, v in t.items() if k != "entries"},
+                    "ic_url": t.get("ic_url") if t.get("ic_published") else None,
                     "club_entries": entries,
                     "seynod_entries": entries,
                 },
-            }
-        except Exception as exc:
-            errors.append({"to_id": tournament["to_id"], "message": str(exc)})
+                "message": ("Inscriptions précédemment publiées ; confirmation IANSEO en attente."
+                            if t.get("stale") else
+                            "Compétition détectée ; recherche incomplète." if partial else
+                            "Compétition trouvée dans les inscriptions publiées."),
+            })
+            return result
+    result["message"] = (
+        "Recherche incomplète : certaines données IANSEO sont indisponibles. Impossible de conclure à une absence d'inscription."
+        if partial else
+        "Aucune compétition trouvée dans les inscriptions publiées ; les listes non publiées restent inconnues."
+    )
+    return result
 
+
+def next_payload(catalog, today, keywords):
     return {
-        "found": False,
-        "message": "Aucune competition future avec inscrits du club recherche trouvee pour le moment.",
-        "checked_candidates": checked,
-        "errors": errors,
-        "coverage_status": "partial" if errors else "published_entries_only",
+        "generated_at_utc": catalog["generated_at_utc"],
+        "today": today.isoformat(),
+        "country": catalog["country"],
+        "keywords": keywords,
+        **next_from_catalog(catalog, today, keywords),
     }
+
+
+def find_next_competition(today: dt.date, keywords: List[str], country: str) -> Dict[str, object]:
+    from build_competition_catalog import build_catalog
+    return next_from_catalog(build_catalog(country, [today.year, today.year + 1], today=today), today, keywords)
 
 
 def main() -> int:
@@ -195,19 +200,17 @@ def main() -> int:
     parser.add_argument("--keywords", default="seynod,0174246")
     parser.add_argument("--country", default="FRA")
     parser.add_argument("--today", default="")
+    parser.add_argument("--catalog", default="data/competition_catalog.json")
     args = parser.parse_args()
 
     today = dt.date.fromisoformat(args.today) if args.today else dt.datetime.now(ZoneInfo("Europe/Paris")).date()
     keywords = [k.strip().lower() for k in args.keywords.split(",") if k.strip()]
 
-    result = find_next_competition(today=today, keywords=keywords, country=args.country)
-    payload = {
-        "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "today": today.isoformat(),
-        "country": args.country,
-        "keywords": keywords,
-        **result,
-    }
+    # Local-only lookup: the scheduled workflow builds the catalog first.
+    catalog = json.loads(Path(args.catalog).read_text(encoding="utf-8"))
+    if catalog.get("country") != args.country:
+        parser.error("Le pays du catalogue ne correspond pas au pays demandé")
+    payload = next_payload(catalog, today, keywords)
 
     with open(args.output, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)

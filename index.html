@@ -501,7 +501,7 @@
         state.catalogTournaments=cat.tournaments||[];
         state.clubCatalog=[...clubs.values()].sort((a,b)=>a.label.localeCompare(b.label,'fr',{sensitivity:'base'}));
         hydrateTrackedEntries();
-      }catch(err){state.catalogMeta={error:err.message};}
+      }catch(err){const sameCountry=state.catalogMeta.country===state.countryRaw; state.catalogMeta={...(sameCountry?state.catalogMeta:{}),error:err.message}; if(!sameCountry){state.catalogTournaments=[]; state.clubCatalog=[];}}
     }
     async function loadSharedState(){
       try{
@@ -842,6 +842,13 @@
     function stripMarkdownImages(v){
       return fixText(v).replace(/!\[[^\]]*]\([^)]*\)/g,'').replace(/\s+/g,' ').trim();
     }
+    function normalizedDepartureTime(value){
+      const m=String(value||'').match(/\b([01]?\d|2[0-3])(?:\s*h(?:([0-5]\d))?|:([0-5]\d))\b/i);
+      return m ? String(Number(m[1])).padStart(2,'0')+'h'+String(Number(m[2]||m[3]||0)).padStart(2,'0') : '';
+    }
+    function uniqueEntryRows(entries){
+      return [...new Map(entries.map(e=>[JSON.stringify([e.name,e.club,e.target,e.category,e.depart,e.time]),e])).values()];
+    }
     function parseEnaEntries(md){
       if(/^\s*</.test(md) || /<html\b/i.test(md)) return parseHtmlEntries(md);
       const out=[]; let currentClub='';
@@ -853,27 +860,27 @@
         if(cells.length<4 || /athl[eè]te|archer|^nom$/i.test(cells[0]) || /^[-: ]+$/.test(cells[0])) continue;
         const grouped=!!currentClub && !extractClubCodes(cells[2]||'').length;
         const depart=cells[grouped?3:4]||'';
-        out.push({name:cells[0],target:cells[1],club:grouped?currentClub:cells[2],category:cells[grouped?2:3]||'',depart,time:(depart.match(/\b\d{1,2}[h:]\d{2}\b/)||[])[0]||''});
+        out.push({name:cells[0],target:cells[1],club:grouped?currentClub:cells[2],category:cells[grouped?2:3]||'',depart,time:normalizedDepartureTime(depart)});
       }
-      return out;
+      return uniqueEntryRows(out);
     }
     function parseHtmlEntries(html){
       const doc=new DOMParser().parseFromString(html,'text/html');
       const out=[]; let club='', headers={};
-      const labels={name:['athlete','archer','name','nom'],club:['country','nation','club','pays','societe'],target:['target','cible'],category:['class','category','categorie','division'],depart:['session','depart','start','departure']};
+      const labels={name:['athlete','archer','name','nom','nomprenom','athletename'],club:['country','nation','club','pays','societe','clubname'],target:['target','cible','targetno'],category:['class','category','categorie','division','cat'],depart:['session','depart','start','departure'],time:['time','heure','horaire','starttime']};
       for(const row of doc.querySelectorAll('tr')){
         const cells=[...row.querySelectorAll(':scope > td, :scope > th')].map(c=>c.textContent.replace(/\s+/g,' ').trim());
         const nonempty=cells.filter(Boolean);
         if(nonempty.length===1 && /^\d{6,7}\s*-/.test(nonempty[0])){club=nonempty[0];headers={};continue;}
         const detected={}; cells.forEach((c,i)=>{for(const [k,v] of Object.entries(labels)) if(v.includes(norm(c))) detected[k]=i;});
-        if(detected.name!==undefined){headers=detected;continue;}
+        if(detected.name!==undefined){headers=detected;if(detected.club!==undefined) club='';continue;}
         const layout=Object.keys(headers).length?headers:(club?{name:0,target:1,category:2,depart:3}:{name:0,target:1,club:2,category:3,depart:4});
         const get=k=>cells[layout[k]]||'';
         if(cells.length<3 || !get('name') || !(get('club')||club)) continue;
         const depart=get('depart');
-        out.push({name:get('name'),target:get('target'),club:get('club')||club,category:get('category'),depart,time:(depart.match(/\b\d{1,2}[h:]\d{2}\b/)||[])[0]||''});
+        out.push({name:get('name'),target:get('target'),club:get('club')||club,category:get('category'),depart,time:normalizedDepartureTime(get('time'))||normalizedDepartureTime(depart)});
       }
-      return out;
+      return uniqueEntryRows(out);
     }
     function arrowCount(text){
       const values=[...String(text||'').matchAll(/(?:apr[eè]s|after)\s*(\d+)\s*(?:fl[èe]ches|arrows)/gi)].map(m=>Number(m[1]));
@@ -937,9 +944,8 @@
     }
     function entryHoraire(e){
       const direct=fixText(e?.horaire||e?.time||e?.start_time||e?.schedule||e?.hour||'').trim();
-      if(direct) return direct;
       const raw=fixText(e?.depart||e?.departure||e?.start||'');
-      return (raw.match(/\b\d{1,2}h\d{2}\b|\b\d{1,2}:\d{2}\b/)||[])[0] || 'Horaire non publié';
+      return normalizedDepartureTime(direct)||normalizedDepartureTime(raw)||'Horaire non publié';
     }
     function entryCategorie(e){
       const raw=fixText(e?.session||e?.category||'').replace(/^S(?:es\.)?\s*\.?\s*\d+\s*/i,'').trim();
@@ -951,6 +957,30 @@
       if(!m) return '';
       const code=String(m[1]||'').toUpperCase();
       return code==='NA' ? '' : code;
+    }
+    function entryDisplayDepartCode(e){
+      const code=entryDepartCode(e);
+      if(code) return code;
+      const raw=fixText(e?.depart||'').trim();
+      const day=raw.match(/\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b/i);
+      const time=normalizedDepartureTime(e?.time)||normalizedDepartureTime(raw);
+      return day && time ? day[1].toUpperCase()+' '+time : '';
+    }
+    function displayDepartLabel(code){
+      return /^(LUNDI|MARDI|MERCREDI|JEUDI|VENDREDI|SAMEDI|DIMANCHE) /.test(code) ? code.charAt(0)+code.slice(1).toLowerCase() : 'Départ '+code;
+    }
+    function buildDisplayDepartureGroups(entries){
+      const groups=buildDepartureGroups(entries);
+      const named=new Map();
+      for(const e of entries){
+        if(entryDepartCode(e)) continue;
+        const dep=entryDisplayDepartCode(e);
+        if(!dep) continue;
+        const group=named.get(dep)||{dep,entries:[],start:null,named:true};
+        group.entries.push(e);named.set(dep,group);
+      }
+      const days=['LUNDI','MARDI','MERCREDI','JEUDI','VENDREDI','SAMEDI','DIMANCHE'];
+      return groups.concat([...named.values()].sort((a,b)=>days.indexOf(a.dep.split(' ')[0])-days.indexOf(b.dep.split(' ')[0])||a.dep.localeCompare(b.dep)));
     }
     function entryHoraireMinutes(e){
       const raw=entryHoraire(e);
@@ -1121,10 +1151,10 @@
       const result=resultIdx.get(key);
       if(result?.score) return {kind:'done',label:'Terminé',score:result.score};
       const g=groups.find(x=>x.dep===dep);
-      if(!g || g.start===null) return {kind:'unknown',label:'Horaire non publié',score:0};
+      if(!g || g.start===null) return {kind:'unknown',label:entryHoraireMinutes(entry)!==null?'Inscription détectée':'Horaire non publié',score:0};
       const now=new Date();
       const current=now.getHours()*60+now.getMinutes();
-      const next=groups.find(x=>(x.start??9999)>(g.start??-1));
+      const next=groups.find(x=>x.start!==null&&x.start>g.start);
       const active=current>=g.start-20 && current<=g.start+DEPART_ACTIVE_WINDOW_MIN && (!next || current<next.start-30);
       if(active) return {kind:'live',label:'Créneau en cours',score:0};
       if(current<g.start-20) return {kind:'upcoming',label:'À venir',score:0};
@@ -1872,15 +1902,15 @@
       $('beforeMeta').textContent=beforeSummary();
       $('upcomingCards').innerHTML=state.tracked.length?state.tracked.map(t=>{
         const entries=entriesForScope(t), clubs=clubsForEntries(entries);
-        const groups=buildDepartureGroups(entries);
+        const groups=buildDisplayDepartureGroups(entries);
         const resultIdx=buildResultIndexForTournament(t.id);
         const selectedDep=String(state.beforeDepartFilter?.[t.id]||'all');
         const filteredEntries=selectedDep==='all'
           ? entries
-          : entries.filter(e=>String(entryDepartCode(e))===selectedDep);
+          : entries.filter(e=>String(entryDisplayDepartCode(e))===selectedDep);
         const expanded=state.expandedBefore.has(t.id);
         const sortedEntries=[...filteredEntries].sort((a,b)=>{
-          const da=String(entryDepartCode(a)||''), db=String(entryDepartCode(b)||'');
+          const da=String(entryDisplayDepartCode(a)||''), db=String(entryDisplayDepartCode(b)||'');
           const depCmp=da.localeCompare(db,'fr',{numeric:true,sensitivity:'base'});
           if(depCmp!==0) return depCmp;
           const ta=entryHoraireMinutes(a), tb=entryHoraireMinutes(b);
@@ -1891,14 +1921,14 @@
         const departChips=[`<button class="btn small ${selectedDep==='all'?'green':'secondary'}" data-filter-depart="${escapeHtml(t.id)}::all">Tous (${entries.length})</button>`].concat(groups.map(g=>{
           const now=new Date();
           const current=now.getHours()*60+now.getMinutes();
-          const next=groups.find(x=>(x.start??9999)>(g.start??-1));
-          const active=g.start!==null && current>=g.start-20 && current<=g.start+DEPART_ACTIVE_WINDOW_MIN && (!next || current<next.start-30);
+          const next=groups.find(x=>x.start!==null&&x.start>g.start);
+          const active=!g.named && g.start!==null && current>=g.start-20 && current<=g.start+DEPART_ACTIVE_WINDOW_MIN && (!next || current<next.start-30);
           const status=active?'en cours':'';
           const selectedClass=selectedDep===String(g.dep)?'green':'secondary';
           const statusTxt=status?` · ${status}`:'';
-          return `<button class="btn small ${selectedClass}" data-filter-depart="${escapeHtml(t.id)}::${escapeHtml(g.dep)}">Départ ${escapeHtml(g.dep)} · ${escapeHtml(formatMinuteLabel(g.start))}${statusTxt} (${g.entries.length})</button>`;
+          return `<button class="btn small ${selectedClass}" data-filter-depart="${escapeHtml(t.id)}::${escapeHtml(g.dep)}">${escapeHtml(displayDepartLabel(g.dep))}${g.named?'':' · '+escapeHtml(formatMinuteLabel(g.start))}${statusTxt} (${g.entries.length})</button>`;
         })).join('');
-        const selectedLabel=selectedDep==='all' ? 'Tous les départs' : `Départ ${selectedDep}`;
+        const selectedLabel=selectedDep==='all' ? 'Tous les départs' : displayDepartLabel(selectedDep);
         return `<article class="card"><h3>${escapeHtml(t.name)}</h3><div class="muted">${escapeHtml(t.date||'Date non renseignée')} · ${entries.length} participant(s) détecté(s) · ${escapeHtml(liveLabel(t))}</div><div class="chips">${clubs.map(c=>`<span class="chip">${escapeHtml(c.club)} · ${c.count}</span>`).join('')||`<span class="chip">${escapeHtml(t.scopeRaw||state.clubRaw||'Aucun club filtré')}</span>`}</div><div class="chips" style="margin-top:6px">${departChips||'<span class="chip">Départs non publiés</span>'}</div><div class="mini-list"><div class="muted" style="margin-bottom:6px">Filtre départ actif: ${escapeHtml(selectedLabel)} · ${filteredEntries.length} inscrit(s)</div><div class="mini-row muted"><strong>Archer</strong><span>Départ</span><span>Horaire</span><span>Cible / catégorie</span></div>${visible.map(e=>{const st=entryStatus(e,groups,resultIdx); const scoreTxt=st.score?` · ${st.score}`:''; return `<div class="mini-row"><strong>${escapeHtml(e.name||'')}</strong><span data-label="Départ">${escapeHtml(entryDepart(e))}<br><small>${escapeHtml(e.club||'')}</small></span><span data-label="Horaire">${escapeHtml(entryHoraire(e))}<br><small>${escapeHtml(st.label+scoreTxt)}</small></span><span data-label="Cible">${escapeHtml(e.target||'-')}<br><small>${escapeHtml(entryCategorie(e))}</small></span></div>`;}).join('')}${filteredEntries.length>14?`<button class="btn small secondary" data-toggle-before="${escapeHtml(t.id)}">${expanded?'Réduire la liste':`Voir tous les participants (${filteredEntries.length})`}</button>`:''}${!filteredEntries.length?'<div class="muted">Aucun participant pour ce départ. Choisis "Tous" ou un autre départ.</div>':''}</div><div class="row" style="margin-top:8px">${t.details?`<a class="btn small secondary" href="${escapeHtml(t.details)}" target="_blank">Fiche</a>`:''}${t.ena?`<a class="btn small secondary" href="${escapeHtml(t.ena)}" target="_blank">Inscrits</a>`:''}${t.url?`<a class="btn small secondary" href="${escapeHtml(t.url)}" target="_blank">Live</a>`:`<span class="badge amber">${escapeHtml(liveLabel(t))}</span>`}${state.admin?`<button class="btn small red" data-remove-track="${escapeHtml(t.id)}">Retirer</button>`:''}</div></article>`;
       }).join(''):'';
       document.querySelectorAll('[data-filter-depart]').forEach(b=>b.onclick=()=>{
@@ -1920,7 +1950,7 @@
     async function searchArchers(){
       await loadClubCatalog(); renderCatalogCoverage();
       state.archerSearchMatches=catalogArcherSearch($('archerSearchInput').value);
-      $('archerSearchResults').innerHTML=state.archerSearchMatches.slice(0,100).map((e,i)=>`<div class="card"><strong>${escapeHtml(e.name)}</strong> · ${escapeHtml(e.club)}<div class="muted">${escapeHtml(e.category)} · ${escapeHtml(e.tournament.name)} · ${escapeHtml(e.tournament.date_text)}</div><button class="btn small" data-select-archer="${i}">Sélectionner et suivre ce tournoi</button></div>`).join('')||'<div class="muted">Aucun nom trouvé dans les inscriptions disponibles. Cela ne signifie pas que cet archer n’est inscrit nulle part.</div>';
+      $('archerSearchResults').innerHTML=state.archerSearchMatches.slice(0,100).map((e,i)=>`<div class="card"><strong>${escapeHtml(e.name)}</strong> · ${escapeHtml(e.club)}<div class="muted">${escapeHtml(e.category)} · ${escapeHtml(e.tournament.name)} · ${escapeHtml(e.tournament.date_text)}${e.tournament.stale||state.catalogMeta.error?' · Liste conservée, à confirmer':''}</div><button class="btn small" data-select-archer="${i}">Sélectionner et suivre ce tournoi</button></div>`).join('')||'<div class="muted">Aucun nom trouvé dans les inscriptions disponibles. Cela ne signifie pas que cet archer n’est inscrit nulle part.</div>';
       if(state.archerSearchMatches.length>100) $('archerSearchResults').insertAdjacentHTML('beforeend','<div class="muted">Plus de 100 résultats : précise le nom.</div>');
       document.querySelectorAll('[data-select-archer]').forEach(b=>b.onclick=()=>{
         const e=state.archerSearchMatches[Number(b.dataset.selectArcher)], t=e.tournament;
@@ -1932,11 +1962,23 @@
         saveLocal(); refresh({manual:true}); syncPublicStateIfEnabled();
       });
     }
+    function catalogCoverageText(meta,tournaments){
+      const published=tournaments.filter(t=>t.entries_status==='published'&&!t.stale&&!meta.error).length;
+      const pending=tournaments.filter(t=>t.entries_status==='not_published'&&!t.stale&&!meta.error).length;
+      const failed=tournaments.filter(t=>t.entries_status==='error').length;
+      const stale=tournaments.filter(t=>(t.stale||meta.error)&&(t.entries||[]).length).length;
+      const calendarErrors=(meta.errors||[]).filter(e=>e.year!==undefined).length;
+      const unknown=tournaments.filter(t=>!t.entries_status||t.entries_status==='not_checked').length;
+      const details=[tournaments.length+' compétitions',published+' listes publiées',pending+' listes non publiées'];
+      if(failed) details.push(failed+' lectures en erreur');
+      if(calendarErrors) details.push(calendarErrors+' calendrier(s) indisponible(s)');
+      if(stale) details.push(stale+' liste(s) conservée(s), à confirmer');
+      if(unknown) details.push(unknown+' non vérifiée(s)');
+      const partial=meta.error||meta.coverage_status==='partial'||failed||calendarErrors;
+      return `${meta.error?'Lecture impossible : '+meta.error+' · ':''}${partial?'Couverture partielle · ':''}${meta.country||'FRA'} · ${details.join(' · ')}. Dernière version du catalogue : ${meta.generated_at_utc?new Date(meta.generated_at_utc).toLocaleString('fr-FR'):'date inconnue'}. Seules les inscriptions publiques IANSEO sont disponibles.`;
+    }
     function renderCatalogCoverage(){
-      const meta=state.catalogMeta;
-      const withEntries=state.catalogTournaments.filter(t=>(t.entries||[]).length).length;
-      const failed=state.catalogTournaments.filter(t=>t.entries_status==='error').length;
-      $('catalogCoverage').textContent=`${meta.error?'Lecture du catalogue impossible : '+meta.error+' · ':''}${meta.country||'FRA'} · ${state.catalogTournaments.length} compétitions, ${withEntries} avec inscriptions détectées${failed?', '+failed+' lectures en erreur':''}. Catalogue du ${meta.generated_at_utc?new Date(meta.generated_at_utc).toLocaleString('fr-FR'):'date inconnue'}. Couverture limitée aux publications IANSEO ; aucun annuaire complet de licenciés.`;
+      $('catalogCoverage').textContent=catalogCoverageText(state.catalogMeta,state.catalogTournaments);
     }
     function renderAdmin(){
       if(!state.admin) return;
@@ -2072,9 +2114,10 @@
         state.foundMatches=ordered; state.selectedFound=ordered[0]?.to_id||'';
         $('foundSelect').innerHTML=ordered.length?ordered.map(m=>{
           const pinned=trackedIds.has(String(m?.to_id||''))?' · suivi':'';
-          return `<option value="${escapeHtml(m.to_id)}">${escapeHtml(m.name)} · ${m.date_text||''} · ${m.club_entries.length} inscrit(s)${pinned}</option>`;
+          const stale=m.stale?' · liste à confirmer':'';
+          return `<option value="${escapeHtml(m.to_id)}">${escapeHtml(m.name)} · ${m.date_text||''} · ${m.club_entries.length} inscrit(s)${pinned}${stale}</option>`;
         }).join(''):'<option>Aucune compétition trouvée</option>';
-        setLog(ordered.length?`${ordered.length} compétition(s) trouvée(s), tournois suivis épinglés en tête.`:'Aucune compétition trouvée dans les inscriptions disponibles. Consulte la couverture du catalogue.');
+        setLog(ordered.length?`${ordered.length} compétition(s) trouvée(s), tournois suivis épinglés en tête.${cat.coverage_status==='partial'?' Recherche incomplète.':''}`:cat.coverage_status==='partial'?'Recherche incomplète : certaines données IANSEO sont indisponibles. Impossible de conclure à une absence d’inscription.':'Aucune compétition trouvée dans les inscriptions publiées. Les listes non publiées restent inconnues.');
       }catch(err){setLog('Recherche impossible: '+escapeHtml(err.message));}
     }
     function followFound(){
