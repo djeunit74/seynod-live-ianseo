@@ -1,19 +1,14 @@
 {
-  "generated_at_utc": "2026-12-20T15:05:01.862301+00:00",
-  "today": "2026-12-20",
+  "generated_at_utc": "2026-12-21T01:52:38.105322+00:00",
+  "today": "2026-12-21",
   "country": "FRA",
   "keywords": [
     "seynod",
     "0174246"
   ],
   "found": false,
-  "checked_candidates": 65,
-  "errors": [
-    {
-      "to_id": "30879",
-      "message": "Liste d'inscrits vide ; dernière liste conservée"
-    }
-  ],
-  "coverage_status": "partial",
-  "message": "Recherche incomplète : certaines données IANSEO sont indisponibles. Impossible de conclure à une absence d'inscription."
+  "checked_candidates": 56,
+  "errors": [],
+  "coverage_status": "published_entries_only",
+  "message": "Aucune compétition trouvée dans les inscriptions publiées ; les listes non publiées restent inconnues."
 }
