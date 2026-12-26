@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-26T01:31:06.311143+00:00",
+  "generated_at_utc": "2026-12-26T14:43:33.194880+00:00",
   "country": "FRA",
   "years": [
     2026,
     2027
   ],
   "today": "2026-12-26",
-  "count": 63,
+  "count": 65,
   "errors": [],
   "coverage_status": "published_entries_only",
   "entries_tournaments": 0,
@@ -26,7 +26,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:05.877073+00:00"
+      "checked_at_utc": "2026-12-26T14:42:16.213792+00:00"
     },
     {
       "to_id": "31700",
@@ -43,7 +43,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:06.874106+00:00"
+      "checked_at_utc": "2026-12-26T14:42:17.538086+00:00"
     },
     {
       "to_id": "30878",
@@ -60,7 +60,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:08.020990+00:00"
+      "checked_at_utc": "2026-12-26T14:42:19.393938+00:00"
     },
     {
       "to_id": "31653",
@@ -77,7 +77,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:09.151532+00:00"
+      "checked_at_utc": "2026-12-26T14:42:20.805222+00:00"
+    },
+    {
+      "to_id": "31937",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Concours Salle 2x18m avec duels - Archers de Moreuil",
+      "organizer": "Compagnie des Archers de Moreuil",
+      "date_text": "2-3 Jan",
+      "end_date": "2027-01-03",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31937",
+      "ena_url": "https://www.ianseo.net/TourData/2027/31937/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/31937/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-26T14:42:22.342433+00:00"
     },
     {
       "to_id": "31332",
@@ -94,7 +111,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:10.121536+00:00"
+      "checked_at_utc": "2026-12-26T14:42:23.539599+00:00"
     },
     {
       "to_id": "31651",
@@ -111,7 +128,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:11.014742+00:00"
+      "checked_at_utc": "2026-12-26T14:42:24.572721+00:00"
     },
     {
       "to_id": "31699",
@@ -128,7 +145,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:11.898498+00:00"
+      "checked_at_utc": "2026-12-26T14:42:25.917668+00:00"
     },
     {
       "to_id": "29804",
@@ -145,7 +162,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:12.806347+00:00"
+      "checked_at_utc": "2026-12-26T14:42:27.159631+00:00"
     },
     {
       "to_id": "30840",
@@ -162,7 +179,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:13.901793+00:00"
+      "checked_at_utc": "2026-12-26T14:42:28.519424+00:00"
     },
     {
       "to_id": "31020",
@@ -179,7 +196,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:14.941592+00:00"
+      "checked_at_utc": "2026-12-26T14:42:29.773136+00:00"
     },
     {
       "to_id": "31145",
@@ -196,7 +213,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:16.103496+00:00"
+      "checked_at_utc": "2026-12-26T14:42:31.241896+00:00"
     },
     {
       "to_id": "31237",
@@ -213,7 +230,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:17.216012+00:00"
+      "checked_at_utc": "2026-12-26T14:42:32.549794+00:00"
     },
     {
       "to_id": "31301",
@@ -230,7 +247,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:18.104755+00:00"
+      "checked_at_utc": "2026-12-26T14:42:33.868596+00:00"
     },
     {
       "to_id": "31338",
@@ -247,7 +264,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:18.998997+00:00"
+      "checked_at_utc": "2026-12-26T14:42:35.098763+00:00"
     },
     {
       "to_id": "31381",
@@ -264,7 +281,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:20.137766+00:00"
+      "checked_at_utc": "2026-12-26T14:42:36.427127+00:00"
     },
     {
       "to_id": "31399",
@@ -281,7 +298,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:21.231062+00:00"
+      "checked_at_utc": "2026-12-26T14:42:37.727709+00:00"
     },
     {
       "to_id": "31422",
@@ -298,7 +315,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:22.140016+00:00"
+      "checked_at_utc": "2026-12-26T14:42:38.771697+00:00"
     },
     {
       "to_id": "31508",
@@ -315,7 +332,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:23.181578+00:00"
+      "checked_at_utc": "2026-12-26T14:42:40.140984+00:00"
     },
     {
       "to_id": "31511",
@@ -332,7 +349,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:24.087546+00:00"
+      "checked_at_utc": "2026-12-26T14:42:41.391425+00:00"
     },
     {
       "to_id": "31531",
@@ -349,7 +366,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:25.097785+00:00"
+      "checked_at_utc": "2026-12-26T14:42:42.646763+00:00"
     },
     {
       "to_id": "31652",
@@ -366,7 +383,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:25.952915+00:00"
+      "checked_at_utc": "2026-12-26T14:42:43.742445+00:00"
     },
     {
       "to_id": "31767",
@@ -383,7 +400,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:26.847798+00:00"
+      "checked_at_utc": "2026-12-26T14:42:44.972519+00:00"
     },
     {
       "to_id": "31782",
@@ -400,7 +417,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:27.737050+00:00"
+      "checked_at_utc": "2026-12-26T14:42:46.054927+00:00"
     },
     {
       "to_id": "31806",
@@ -417,7 +434,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:28.846640+00:00"
+      "checked_at_utc": "2026-12-26T14:42:47.289951+00:00"
     },
     {
       "to_id": "31821",
@@ -434,7 +451,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:29.828133+00:00"
+      "checked_at_utc": "2026-12-26T14:42:48.482269+00:00"
     },
     {
       "to_id": "31862",
@@ -451,7 +468,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:30.988102+00:00"
+      "checked_at_utc": "2026-12-26T14:42:49.840991+00:00"
     },
     {
       "to_id": "31905",
@@ -468,7 +485,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:32.218257+00:00"
+      "checked_at_utc": "2026-12-26T14:42:51.180159+00:00"
+    },
+    {
+      "to_id": "31969",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat Départemental 06",
+      "organizer": "Arc Club de Nice",
+      "date_text": "14 Jan",
+      "end_date": "2027-01-14",
+      "details_url": "https://www.ianseo.net/Details.php?toId=31969",
+      "ena_url": "https://www.ianseo.net/TourData/2027/31969/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/31969/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-26T14:42:52.259383+00:00"
     },
     {
       "to_id": "31326",
@@ -485,7 +519,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:33.128926+00:00"
+      "checked_at_utc": "2026-12-26T14:42:53.328760+00:00"
     },
     {
       "to_id": "31896",
@@ -502,7 +536,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:33.938940+00:00"
+      "checked_at_utc": "2026-12-26T14:42:54.410084+00:00"
     },
     {
       "to_id": "31307",
@@ -519,7 +553,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:34.967460+00:00"
+      "checked_at_utc": "2026-12-26T14:42:55.683374+00:00"
     },
     {
       "to_id": "31325",
@@ -536,7 +570,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:35.867619+00:00"
+      "checked_at_utc": "2026-12-26T14:42:56.772972+00:00"
     },
     {
       "to_id": "31455",
@@ -553,7 +587,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:36.820788+00:00"
+      "checked_at_utc": "2026-12-26T14:42:57.800029+00:00"
     },
     {
       "to_id": "31489",
@@ -570,7 +604,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:37.891864+00:00"
+      "checked_at_utc": "2026-12-26T14:42:59.155855+00:00"
     },
     {
       "to_id": "31491",
@@ -587,7 +621,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:38.952961+00:00"
+      "checked_at_utc": "2026-12-26T14:43:00.165615+00:00"
     },
     {
       "to_id": "31672",
@@ -604,7 +638,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:39.899982+00:00"
+      "checked_at_utc": "2026-12-26T14:43:01.201910+00:00"
     },
     {
       "to_id": "31770",
@@ -621,7 +655,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:40.945087+00:00"
+      "checked_at_utc": "2026-12-26T14:43:02.445602+00:00"
     },
     {
       "to_id": "31793",
@@ -638,7 +672,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:41.850905+00:00"
+      "checked_at_utc": "2026-12-26T14:43:03.577334+00:00"
     },
     {
       "to_id": "31800",
@@ -655,7 +689,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:42.684622+00:00"
+      "checked_at_utc": "2026-12-26T14:43:04.663470+00:00"
     },
     {
       "to_id": "31813",
@@ -672,7 +706,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:43.674860+00:00"
+      "checked_at_utc": "2026-12-26T14:43:05.897721+00:00"
     },
     {
       "to_id": "31897",
@@ -689,7 +723,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:44.592833+00:00"
+      "checked_at_utc": "2026-12-26T14:43:07.027666+00:00"
     },
     {
       "to_id": "31423",
@@ -706,7 +740,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:45.428440+00:00"
+      "checked_at_utc": "2026-12-26T14:43:08.165809+00:00"
     },
     {
       "to_id": "31918",
@@ -723,7 +757,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:46.330260+00:00"
+      "checked_at_utc": "2026-12-26T14:43:09.302924+00:00"
     },
     {
       "to_id": "31324",
@@ -740,7 +774,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:47.236204+00:00"
+      "checked_at_utc": "2026-12-26T14:43:10.409613+00:00"
     },
     {
       "to_id": "31802",
@@ -757,7 +791,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:48.098244+00:00"
+      "checked_at_utc": "2026-12-26T14:43:11.491800+00:00"
     },
     {
       "to_id": "31885",
@@ -774,7 +808,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:49.133851+00:00"
+      "checked_at_utc": "2026-12-26T14:43:12.734348+00:00"
     },
     {
       "to_id": "31924",
@@ -791,7 +825,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:50.326579+00:00"
+      "checked_at_utc": "2026-12-26T14:43:14.086870+00:00"
     },
     {
       "to_id": "31931",
@@ -808,7 +842,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:51.236286+00:00"
+      "checked_at_utc": "2026-12-26T14:43:15.162987+00:00"
     },
     {
       "to_id": "31552",
@@ -825,7 +859,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:52.276280+00:00"
+      "checked_at_utc": "2026-12-26T14:43:16.373442+00:00"
     },
     {
       "to_id": "31238",
@@ -842,7 +876,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:53.203880+00:00"
+      "checked_at_utc": "2026-12-26T14:43:17.535264+00:00"
     },
     {
       "to_id": "31724",
@@ -859,7 +893,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:54.083503+00:00"
+      "checked_at_utc": "2026-12-26T14:43:18.617640+00:00"
     },
     {
       "to_id": "31792",
@@ -876,7 +910,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:54.967880+00:00"
+      "checked_at_utc": "2026-12-26T14:43:19.662812+00:00"
     },
     {
       "to_id": "31903",
@@ -893,7 +927,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:55.895147+00:00"
+      "checked_at_utc": "2026-12-26T14:43:20.722542+00:00"
     },
     {
       "to_id": "31959",
@@ -910,7 +944,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:56.860967+00:00"
+      "checked_at_utc": "2026-12-26T14:43:21.804799+00:00"
     },
     {
       "to_id": "31521",
@@ -927,7 +961,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:57.739770+00:00"
+      "checked_at_utc": "2026-12-26T14:43:22.887185+00:00"
     },
     {
       "to_id": "30610",
@@ -944,7 +978,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:58.886103+00:00"
+      "checked_at_utc": "2026-12-26T14:43:24.294948+00:00"
     },
     {
       "to_id": "31914",
@@ -961,7 +995,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:30:59.792071+00:00"
+      "checked_at_utc": "2026-12-26T14:43:25.337332+00:00"
     },
     {
       "to_id": "31539",
@@ -978,7 +1012,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:00.650556+00:00"
+      "checked_at_utc": "2026-12-26T14:43:26.435143+00:00"
     },
     {
       "to_id": "31950",
@@ -995,7 +1029,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:01.625337+00:00"
+      "checked_at_utc": "2026-12-26T14:43:27.479625+00:00"
     },
     {
       "to_id": "30503",
@@ -1012,7 +1046,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:02.531186+00:00"
+      "checked_at_utc": "2026-12-26T14:43:28.540280+00:00"
     },
     {
       "to_id": "30724",
@@ -1029,7 +1063,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:03.433457+00:00"
+      "checked_at_utc": "2026-12-26T14:43:29.628460+00:00"
     },
     {
       "to_id": "31893",
@@ -1046,7 +1080,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:04.522586+00:00"
+      "checked_at_utc": "2026-12-26T14:43:30.998248+00:00"
     },
     {
       "to_id": "30401",
@@ -1063,7 +1097,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:05.412627+00:00"
+      "checked_at_utc": "2026-12-26T14:43:32.107861+00:00"
     },
     {
       "to_id": "31158",
@@ -1080,7 +1114,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-26T01:31:06.311083+00:00"
+      "checked_at_utc": "2026-12-26T14:43:33.194776+00:00"
     }
   ]
 }
