@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-28T18:40:57.638140+00:00",
+  "generated_at_utc": "2026-12-29T02:12:28.728493+00:00",
   "country": "FRA",
   "years": [
     2026,
     2027
   ],
-  "today": "2026-12-28",
-  "count": 70,
+  "today": "2026-12-29",
+  "count": 76,
   "errors": [],
   "coverage_status": "published_entries_only",
   "entries_tournaments": 0,
@@ -26,7 +26,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:01.584393+00:00"
+      "checked_at_utc": "2026-12-29T02:11:02.602899+00:00"
     },
     {
       "to_id": "31700",
@@ -43,7 +43,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:03.070913+00:00"
+      "checked_at_utc": "2026-12-29T02:11:03.950141+00:00"
     },
     {
       "to_id": "30878",
@@ -60,7 +60,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:25.551471+00:00"
+      "checked_at_utc": "2026-12-29T02:11:05.354876+00:00"
     },
     {
       "to_id": "31653",
@@ -77,7 +77,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:32.509958+00:00"
+      "checked_at_utc": "2026-12-29T02:11:07.240401+00:00"
     },
     {
       "to_id": "31937",
@@ -94,7 +94,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:47.199141+00:00"
+      "checked_at_utc": "2026-12-29T02:11:08.523791+00:00"
+    },
+    {
+      "to_id": "32027",
+      "country": "FRA",
+      "year": "2027",
+      "name": "CONCOURS TIR à 18m ELANCOURT",
+      "organizer": "Compagnie d'arc d'Elancourt",
+      "date_text": "2-3 Jan",
+      "end_date": "2027-01-03",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32027",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32027/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32027/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:11:09.748830+00:00"
     },
     {
       "to_id": "31332",
@@ -111,7 +128,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:53.561105+00:00"
+      "checked_at_utc": "2026-12-29T02:11:10.968888+00:00"
     },
     {
       "to_id": "31651",
@@ -128,7 +145,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:54.806843+00:00"
+      "checked_at_utc": "2026-12-29T02:11:12.341502+00:00"
     },
     {
       "to_id": "31699",
@@ -145,7 +162,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:55.870865+00:00"
+      "checked_at_utc": "2026-12-29T02:11:13.441248+00:00"
     },
     {
       "to_id": "29804",
@@ -162,7 +179,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:56.974564+00:00"
+      "checked_at_utc": "2026-12-29T02:11:15.544092+00:00"
     },
     {
       "to_id": "30840",
@@ -179,7 +196,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:58.150561+00:00"
+      "checked_at_utc": "2026-12-29T02:11:16.626557+00:00"
     },
     {
       "to_id": "31020",
@@ -196,7 +213,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:38:59.536669+00:00"
+      "checked_at_utc": "2026-12-29T02:11:17.823453+00:00"
     },
     {
       "to_id": "31145",
@@ -213,7 +230,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:00.988443+00:00"
+      "checked_at_utc": "2026-12-29T02:11:19.182332+00:00"
     },
     {
       "to_id": "31237",
@@ -230,7 +247,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:02.259172+00:00"
+      "checked_at_utc": "2026-12-29T02:11:20.817694+00:00"
     },
     {
       "to_id": "31301",
@@ -247,7 +264,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:03.690317+00:00"
+      "checked_at_utc": "2026-12-29T02:11:21.746253+00:00"
     },
     {
       "to_id": "31338",
@@ -264,7 +281,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:04.989338+00:00"
+      "checked_at_utc": "2026-12-29T02:11:22.757325+00:00"
     },
     {
       "to_id": "31381",
@@ -281,7 +298,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:06.442118+00:00"
+      "checked_at_utc": "2026-12-29T02:11:23.867111+00:00"
     },
     {
       "to_id": "31399",
@@ -298,7 +315,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:07.580183+00:00"
+      "checked_at_utc": "2026-12-29T02:11:25.167600+00:00"
     },
     {
       "to_id": "31422",
@@ -315,7 +332,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:08.527820+00:00"
+      "checked_at_utc": "2026-12-29T02:11:26.191038+00:00"
     },
     {
       "to_id": "31508",
@@ -332,7 +349,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:09.580696+00:00"
+      "checked_at_utc": "2026-12-29T02:11:27.617267+00:00"
     },
     {
       "to_id": "31511",
@@ -349,7 +366,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:10.582793+00:00"
+      "checked_at_utc": "2026-12-29T02:11:28.959704+00:00"
     },
     {
       "to_id": "31531",
@@ -366,7 +383,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:11.638079+00:00"
+      "checked_at_utc": "2026-12-29T02:11:30.702391+00:00"
     },
     {
       "to_id": "31652",
@@ -383,7 +400,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:13.025696+00:00"
+      "checked_at_utc": "2026-12-29T02:11:32.133101+00:00"
     },
     {
       "to_id": "31767",
@@ -400,7 +417,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:14.525998+00:00"
+      "checked_at_utc": "2026-12-29T02:11:33.684630+00:00"
     },
     {
       "to_id": "31782",
@@ -417,7 +434,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:15.609936+00:00"
+      "checked_at_utc": "2026-12-29T02:11:35.111931+00:00"
     },
     {
       "to_id": "31806",
@@ -434,7 +451,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:17.031134+00:00"
+      "checked_at_utc": "2026-12-29T02:11:36.477190+00:00"
     },
     {
       "to_id": "31821",
@@ -451,7 +468,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:18.057990+00:00"
+      "checked_at_utc": "2026-12-29T02:11:37.648389+00:00"
     },
     {
       "to_id": "31862",
@@ -468,7 +485,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:19.294336+00:00"
+      "checked_at_utc": "2026-12-29T02:11:38.912320+00:00"
     },
     {
       "to_id": "31905",
@@ -485,7 +502,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:20.633818+00:00"
+      "checked_at_utc": "2026-12-29T02:11:40.083697+00:00"
+    },
+    {
+      "to_id": "32031",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Tir du nouvel an - Concours Sélectif Valenciennes 2027",
+      "organizer": "VUC Valenciennes",
+      "date_text": "9-10 Jan",
+      "end_date": "2027-01-10",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32031",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32031/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32031/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:11:41.432507+00:00"
     },
     {
       "to_id": "31326",
@@ -502,7 +536,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:21.590921+00:00"
+      "checked_at_utc": "2026-12-29T02:11:42.668761+00:00"
     },
     {
       "to_id": "31896",
@@ -519,7 +553,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:22.532113+00:00"
+      "checked_at_utc": "2026-12-29T02:11:43.741722+00:00"
     },
     {
       "to_id": "31307",
@@ -536,7 +570,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:23.871520+00:00"
+      "checked_at_utc": "2026-12-29T02:11:45.035906+00:00"
     },
     {
       "to_id": "31325",
@@ -553,7 +587,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:24.802561+00:00"
+      "checked_at_utc": "2026-12-29T02:11:46.097505+00:00"
     },
     {
       "to_id": "31455",
@@ -570,7 +604,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:25.758706+00:00"
+      "checked_at_utc": "2026-12-29T02:11:47.115843+00:00"
     },
     {
       "to_id": "31489",
@@ -587,7 +621,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:27.083809+00:00"
+      "checked_at_utc": "2026-12-29T02:11:49.112333+00:00"
     },
     {
       "to_id": "31491",
@@ -604,7 +638,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:28.021580+00:00"
+      "checked_at_utc": "2026-12-29T02:11:50.120778+00:00"
     },
     {
       "to_id": "31672",
@@ -621,7 +655,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:28.976926+00:00"
+      "checked_at_utc": "2026-12-29T02:11:51.108842+00:00"
     },
     {
       "to_id": "31770",
@@ -638,7 +672,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:30.072945+00:00"
+      "checked_at_utc": "2026-12-29T02:11:52.208503+00:00"
     },
     {
       "to_id": "31793",
@@ -655,7 +689,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:31.066512+00:00"
+      "checked_at_utc": "2026-12-29T02:11:53.349113+00:00"
     },
     {
       "to_id": "31800",
@@ -672,7 +706,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:32.005035+00:00"
+      "checked_at_utc": "2026-12-29T02:11:54.301184+00:00"
     },
     {
       "to_id": "31813",
@@ -689,7 +723,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:33.093877+00:00"
+      "checked_at_utc": "2026-12-29T02:11:55.362882+00:00"
     },
     {
       "to_id": "31897",
@@ -706,7 +740,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:34.094728+00:00"
+      "checked_at_utc": "2026-12-29T02:11:56.274758+00:00"
     },
     {
       "to_id": "31423",
@@ -723,7 +757,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:35.047559+00:00"
+      "checked_at_utc": "2026-12-29T02:11:57.400343+00:00"
     },
     {
       "to_id": "31918",
@@ -740,7 +774,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:35.985456+00:00"
+      "checked_at_utc": "2026-12-29T02:11:58.501609+00:00"
     },
     {
       "to_id": "32003",
@@ -757,7 +791,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:37.010883+00:00"
+      "checked_at_utc": "2026-12-29T02:11:59.428263+00:00"
     },
     {
       "to_id": "32022",
@@ -774,7 +808,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:38.018203+00:00"
+      "checked_at_utc": "2026-12-29T02:12:00.373888+00:00"
+    },
+    {
+      "to_id": "32033",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat du Finistère Individuel 18 m Jeunes et BB",
+      "organizer": "CD29 et La Compagnie d'Arc de Plourin les Morlaix",
+      "date_text": "23 Jan",
+      "end_date": "2027-01-23",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32033",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32033/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32033/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:12:01.505854+00:00"
     },
     {
       "to_id": "31324",
@@ -791,7 +842,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:38.947868+00:00"
+      "checked_at_utc": "2026-12-29T02:12:02.412677+00:00"
     },
     {
       "to_id": "31802",
@@ -808,7 +859,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:39.899709+00:00"
+      "checked_at_utc": "2026-12-29T02:12:03.320040+00:00"
     },
     {
       "to_id": "31885",
@@ -825,7 +876,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:41.052034+00:00"
+      "checked_at_utc": "2026-12-29T02:12:04.532166+00:00"
     },
     {
       "to_id": "31924",
@@ -842,7 +893,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:42.141100+00:00"
+      "checked_at_utc": "2026-12-29T02:12:05.600314+00:00"
     },
     {
       "to_id": "31931",
@@ -859,7 +910,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:43.096144+00:00"
+      "checked_at_utc": "2026-12-29T02:12:06.517916+00:00"
     },
     {
       "to_id": "31969",
@@ -876,7 +927,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:44.001321+00:00"
+      "checked_at_utc": "2026-12-29T02:12:07.442600+00:00"
+    },
+    {
+      "to_id": "32034",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat du Finistère 18 m Adultes",
+      "organizer": "CD29 et La Compagnie d'Arc de Plourin Les Morlaix",
+      "date_text": "24 Jan",
+      "end_date": "2027-01-24",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32034",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32034/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32034/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:12:08.314251+00:00"
     },
     {
       "to_id": "31552",
@@ -893,7 +961,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:45.061291+00:00"
+      "checked_at_utc": "2026-12-29T02:12:09.363520+00:00"
     },
     {
       "to_id": "31238",
@@ -910,7 +978,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:46.073034+00:00"
+      "checked_at_utc": "2026-12-29T02:12:10.339148+00:00"
     },
     {
       "to_id": "31724",
@@ -927,7 +995,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:47.640967+00:00"
+      "checked_at_utc": "2026-12-29T02:12:11.295423+00:00"
     },
     {
       "to_id": "31792",
@@ -944,7 +1012,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:48.596640+00:00"
+      "checked_at_utc": "2026-12-29T02:12:12.201053+00:00"
     },
     {
       "to_id": "31903",
@@ -961,7 +1029,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:49.524585+00:00"
+      "checked_at_utc": "2026-12-29T02:12:13.297247+00:00"
     },
     {
       "to_id": "31959",
@@ -978,7 +1046,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:50.473441+00:00"
+      "checked_at_utc": "2026-12-29T02:12:14.324928+00:00"
+    },
+    {
+      "to_id": "32018",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat départemental individuel 37",
+      "organizer": "CDTA 37",
+      "date_text": "30-31 Jan",
+      "end_date": "2027-01-31",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32018",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32018/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32018/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:12:15.228047+00:00"
     },
     {
       "to_id": "32023",
@@ -995,7 +1080,24 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:51.482416+00:00"
+      "checked_at_utc": "2026-12-29T02:12:16.145516+00:00"
+    },
+    {
+      "to_id": "32030",
+      "country": "FRA",
+      "year": "2027",
+      "name": "Championnat de l'Aude 2027 - salle - 2x18 m",
+      "organizer": "Castelnaudary",
+      "date_text": "31 Jan",
+      "end_date": "2027-01-31",
+      "details_url": "https://www.ianseo.net/Details.php?toId=32030",
+      "ena_url": "https://www.ianseo.net/TourData/2027/32030/ENA.php",
+      "ic_url": "https://www.ianseo.net/TourData/2027/32030/IC.php",
+      "ic_published": false,
+      "entries_status": "not_published",
+      "entries_count": 0,
+      "entries": [],
+      "checked_at_utc": "2026-12-29T02:12:17.172609+00:00"
     },
     {
       "to_id": "31521",
@@ -1012,7 +1114,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:52.384800+00:00"
+      "checked_at_utc": "2026-12-29T02:12:18.195627+00:00"
     },
     {
       "to_id": "31997",
@@ -1029,7 +1131,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:53.297121+00:00"
+      "checked_at_utc": "2026-12-29T02:12:19.116552+00:00"
     },
     {
       "to_id": "30610",
@@ -1046,7 +1148,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:54.529310+00:00"
+      "checked_at_utc": "2026-12-29T02:12:20.319666+00:00"
     },
     {
       "to_id": "31914",
@@ -1063,7 +1165,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:57.052764+00:00"
+      "checked_at_utc": "2026-12-29T02:12:21.239505+00:00"
     },
     {
       "to_id": "31998",
@@ -1080,7 +1182,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:39:58.045153+00:00"
+      "checked_at_utc": "2026-12-29T02:12:22.113530+00:00"
     },
     {
       "to_id": "31539",
@@ -1097,7 +1199,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:04.779307+00:00"
+      "checked_at_utc": "2026-12-29T02:12:23.049561+00:00"
     },
     {
       "to_id": "31950",
@@ -1114,7 +1216,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:07.731816+00:00"
+      "checked_at_utc": "2026-12-29T02:12:23.950658+00:00"
     },
     {
       "to_id": "30503",
@@ -1131,7 +1233,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:34.478051+00:00"
+      "checked_at_utc": "2026-12-29T02:12:24.862262+00:00"
     },
     {
       "to_id": "30724",
@@ -1148,7 +1250,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:41.009244+00:00"
+      "checked_at_utc": "2026-12-29T02:12:25.774785+00:00"
     },
     {
       "to_id": "31893",
@@ -1165,7 +1267,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:45.099782+00:00"
+      "checked_at_utc": "2026-12-29T02:12:26.918913+00:00"
     },
     {
       "to_id": "30401",
@@ -1182,7 +1284,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:56.583200+00:00"
+      "checked_at_utc": "2026-12-29T02:12:27.823539+00:00"
     },
     {
       "to_id": "31158",
@@ -1199,7 +1301,7 @@
       "entries_status": "not_published",
       "entries_count": 0,
       "entries": [],
-      "checked_at_utc": "2026-12-28T18:40:57.638085+00:00"
+      "checked_at_utc": "2026-12-29T02:12:28.728447+00:00"
     }
   ]
 }
